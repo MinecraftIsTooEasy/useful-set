@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "useful_set",
+  "version": "${version}",
+  "name": "实用集合",
+  "description": "林业矿车、岩浆漏斗无限燃料、管道与过滤器等 MITE 1.6.4 功能集合",
+  "authors": [
+    "wensc"
+  ],
+  "license": "MIT",
+  "contact": {
+    "homepage": "https://www.wensc.cn"
+  },
+  "environment": "*",
+  "icon": "assets/useful_set/textures/icon.png",
+  "depends": {
+    "minecraft": "1.6.4-mite",
+    "fishmodloader": ">=3.4.1",
+    "rusted_iron_core": ">=1.6.0"
+  },
+  "entrypoints": {
+    "main": [
+      "cn.wensc.mitemod.usefulset.UsefulSetInit"
+    ]
+  },
+  "mixins": [
+    "useful_set.mixins.json",
+    "useful_set.client.mixins.json"
+  ],
+  "accessWidener": "useful_set.accesswidener",
+  "custom": {
+    "loom:injected_interfaces": {
+      "net/minecraft/EntityPlayer": [
+        "cn/wensc/mitemod/usefulset/api/IUsefulSetPlayer"
+      ]
+    }
+  }
+}

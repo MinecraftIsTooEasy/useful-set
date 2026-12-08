@@ -1,0 +1,102 @@
+Only the blocks that this tool is effective against are listed.
+
+Decay Rate vs Entity
+--------------------
+General Factor: x1
+All: 100
+
+Decay Rate vs Block
+-------------------
+General Factor: x1
+Block[5][0] 橡木木板: 80
+Block[5][1] 云杉木板: 80
+Block[5][2] 桦木木板: 80
+Block[5][3] 丛林木板: 80
+Block[17][0] 橡木 (log): 120
+Block[17][1] 云杉木 (log): 120
+Block[17][2] 白桦木 (log): 120
+Block[17][3] 丛林木 (log): 120
+Block[20] 玻璃: 200
+Block[24][0] 沙石: 150
+Block[24][1] 錾制沙石: 150
+Block[24][2] 平滑沙石: 150
+Block[24][3] 神圣沙石: 150
+Block[25] 音符盒: 80
+Block[47] 书架: 150
+Block[53] 橡木楼梯: 80
+Block[54] 箱子: 20
+Block[58][0] 燧石工具台: 160
+Block[58][1] 燧石工具台: 160
+Block[58][2] 燧石工具台: 160
+Block[58][3] 燧石工具台: 160
+Block[58][4] 铜工作台: 160
+Block[58][5] 银工作台: 160
+Block[58][6] 金工作台: 160
+Block[58][7] 铁工作台: 160
+Block[58][8] 古代金属工作台: 160
+Block[58][9] 秘银工作台: 160
+Block[58][10] 艾德曼工作台: 160
+Block[58][11] 黑曜石工具台: 160
+Block[58][12] 黑曜石工具台: 160
+Block[58][13] 黑曜石工具台: 160
+Block[58][14] 黑曜石工具台: 160
+Block[63] 告示牌 (standing): 10
+Block[64] 木门: 25
+Block[65] 梯子: 50
+Block[68] 告示牌 (mounted): 10
+Block[72] 压力板 (wood): 50
+Block[79] 冰: 100
+Block[81] 仙人掌: 40
+Block[82] 粘土块: 80
+Block[83] 甘蔗: 8
+Block[84] 唱片机: 200
+Block[85] 栅栏: 40
+Block[86] 南瓜: 60
+Block[89] 荧石: 30
+Block[91] 南瓜灯: 100
+Block[96] 活板门: 80
+Block[97][0] 石头怪物蛋: 75
+Block[97][1] 圆石怪物蛋: 75
+Block[97][2] 石砖怪物蛋: 75
+Block[97][3] 地狱岩怪物蛋: 75
+Block[97][4] 石头怪物蛋: 75
+Block[99] 蘑菇 (brown, giant): 20
+Block[100] 蘑菇 (red, giant): 20
+Block[102] 玻璃板: 10
+Block[103] 西瓜: 60
+Block[107] 栅栏门: 200
+Block[125][0] 橡木台阶 (double): 80
+Block[125][1] 云杉木台阶 (double): 80
+Block[125][2] 白桦木台阶 (double): 80
+Block[125][3] 丛林木台阶 (double): 80
+Block[126][0] 橡木台阶 (single): 40
+Block[126][1] 云杉木台阶 (single): 40
+Block[126][2] 白桦木台阶 (single): 40
+Block[126][3] 丛林木台阶 (single): 40
+Block[134] 云杉木楼梯: 80
+Block[135] 桦木楼梯: 80
+Block[136] 丛林木楼梯: 80
+Block[138] 信标: 300
+Block[146] 陷阱箱: 20
+Block[151] 阳光传感器: 20
+Block[159][0] 白色染色粘土 (colored): 180
+Block[159][1] 橙色染色粘土 (colored): 180
+Block[159][2] 品红色染色粘土 (colored): 180
+Block[159][3] 淡蓝色染色粘土 (colored): 180
+Block[159][4] 黄色染色粘土 (colored): 180
+Block[159][5] 黄绿色染色粘土 (colored): 180
+Block[159][6] 粉色染色粘土 (colored): 180
+Block[159][7] 灰色染色粘土 (colored): 180
+Block[159][8] 淡灰色染色粘土 (colored): 180
+Block[159][9] 青色染色粘土 (colored): 180
+Block[159][10] 紫色染色粘土 (colored): 180
+Block[159][11] 蓝色染色粘土 (colored): 180
+Block[159][12] 棕色染色粘土 (colored): 180
+Block[159][13] 绿色染色粘土 (colored): 180
+Block[159][14] 红色染色粘土 (colored): 180
+Block[159][15] 黑色染色粘土 (colored): 180
+Block[172] 硬化粘土: 180
+Block[218] 粘土炉 (idle): 50
+Block[219] 粘土炉 (active): 50
+Block[250] 硬化粘土炉 (idle): 100
+Block[251] 硬化粘土炉 (active): 100

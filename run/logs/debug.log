@@ -1,0 +1,678 @@
+[17:18:13] [main/INFO] (GameRemapper) Found mapped jar cache
+[17:18:14] [main/INFO] (fishmodloader) Loading 10 mods: 
+	- extragui 1.3.6
+	- fishmodloader 3.4.2
+	- fpsplus Ver-B-LF
+	- java 17
+	- many-lib 2.3.0
+	- minecraft 1.6.4-mite
+	- modmenu 10.1.1
+	- pinin 1.6.0
+	- rusted_iron_core 1.6.1
+	- useful_set 0.1.0
+[17:18:14] [main/INFO] (Mixin) SpongePowered MIXIN Subsystem Version=0.8.5 Source=file:/C:/Users/niesh/.gradle/caches/modules-2/files-2.1/com.github.MinecraftIsTooEasy/FishModLoader/3.4.3/8f06f64a5c04d49fcb5bf114fcba1283248dc4f1/FishModLoader-3.4.3.jar Service=Knot/FishModLoader Env=CLIENT
+[17:18:14] [main/DEBUG] (Mixin) Error cleaning class output directory: .mixin.out
+[17:18:14] [main/DEBUG] (Mixin) Initialising Mixin Platform Manager
+[17:18:14] [main/DEBUG] (Mixin) Adding mixin platform agents for container ContainerHandleURI(file:///C:/Users/niesh/.gradle/caches/modules-2/files-2.1/com.github.MinecraftIsTooEasy/FishModLoader/3.4.3/8f06f64a5c04d49fcb5bf114fcba1283248dc4f1/FishModLoader-3.4.3.jar)
+[17:18:14] [main/DEBUG] (Mixin) Instancing new MixinPlatformAgentDefault for ContainerHandleURI(file:///C:/Users/niesh/.gradle/caches/modules-2/files-2.1/com.github.MinecraftIsTooEasy/FishModLoader/3.4.3/8f06f64a5c04d49fcb5bf114fcba1283248dc4f1/FishModLoader-3.4.3.jar)
+[17:18:14] [main/DEBUG] (Mixin) MixinPlatformAgentDefault accepted container ContainerHandleURI(file:///C:/Users/niesh/.gradle/caches/modules-2/files-2.1/com.github.MinecraftIsTooEasy/FishModLoader/3.4.3/8f06f64a5c04d49fcb5bf114fcba1283248dc4f1/FishModLoader-3.4.3.jar)
+[17:18:14] [main/DEBUG] (Mixin) Instancing new MixinPlatformAgentDefault for ContainerHandleURI(file:///C:/Users/niesh/.gradle/caches/modules-2/files-2.1/com.github.MinecraftIsTooEasy/FishModLoader/3.4.3/8f06f64a5c04d49fcb5bf114fcba1283248dc4f1/FishModLoader-3.4.3.jar)
+[17:18:14] [main/DEBUG] (Mixin) MixinPlatformAgentDefault accepted container ContainerHandleURI(file:///C:/Users/niesh/.gradle/caches/modules-2/files-2.1/com.github.MinecraftIsTooEasy/FishModLoader/3.4.3/8f06f64a5c04d49fcb5bf114fcba1283248dc4f1/FishModLoader-3.4.3.jar)
+[17:18:14] [main/DEBUG] (Mixin) Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:ContainerHandleURI(file:///C:/Users/niesh/.gradle/caches/modules-2/files-2.1/com.github.MinecraftIsTooEasy/FishModLoader/3.4.3/8f06f64a5c04d49fcb5bf114fcba1283248dc4f1/FishModLoader-3.4.3.jar)]
+[17:18:14] [main/DEBUG] (Mixin) Processing prepare() for PlatformAgent[MixinPlatformAgentDefault:ContainerHandleURI(file:///C:/Users/niesh/.gradle/caches/modules-2/files-2.1/com.github.MinecraftIsTooEasy/FishModLoader/3.4.3/8f06f64a5c04d49fcb5bf114fcba1283248dc4f1/FishModLoader-3.4.3.jar)]
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:api.ItemToolMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:client.ClientPlayerMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:client.DefaultResourcePackMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:client.MainMenuMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:client.SimpleResourceManagerMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:client.TileEntityRendererMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:CommandHandlerTrans for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:DedicatedServerMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:entrypoint.ClientEntrypointMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:entrypoint.ServerEntrypointMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.AllowedCharFix for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.ChatFix for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.EnchantmentPiercingTranslationFix for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.fix_creative_inv.ContainerCreativeMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.fix_creative_inv.GuiCreativeMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.fix_creative_inv.SlotCreativeInvMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.fix_minecart.EntityMinecartChestTrans for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.fix_minecart.EntityMinecartContainerMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.fix_nbt.NBTTagCompoundMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.fix_nbt.ServerPlayerMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.fix_nbt.WorldInfoSharedMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.fix_recipe.ItemMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.fix_recipe.RecipeHelperMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.FixAntiCheat for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.FixAnvilStackCrash for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.FixBoundingBoxCheck for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.FixCrash2 for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.FixCurse for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.FixFallingSand for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.FixLongHashMap for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.FixLongHashMapWorld for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.FixMinecart for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.FixRender for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.FixServerCrash for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.FixString for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.FixTNT for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.FixVoid for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.FpsUnlimit2 for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.FpsUnlimited for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.RedstoneTorchFix for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.skin.SkinFixTransform for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.skin.ThreadDownloadImageDataAccessor for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:fix.WeaponDamageTranslationFix for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:id_extend.BipedRendererMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:id_extend.BlockFireMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:id_extend.BlockMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:id_extend.ChunkMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:id_extend.ChunkRegionLoaderMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:id_extend.ChunkSectionMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:id_extend.EndermanMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:id_extend.EntityItemMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:id_extend.ItemBlockMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:id_extend.ItemMapMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:id_extend.ItemMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:id_extend.ItemStackMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:id_extend.MinecraftMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:id_extend.NetClientHandlerMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:id_extend.PacketMultiBlockChangeMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:id_extend.PlayerRendererMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:id_extend.PotionMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:id_extend.RecipeHelperMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:id_extend.ReferenceFileWriterMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:id_extend.SnowManRendererMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:id_extend.StatisticMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:id_extend.WitchRendererMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:id_extend.WorldMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:LanguageLoaderTrans for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:LocaleLanguageTrans for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:MinecraftServerTrans for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:MinecraftTrans for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:network.Packet2ClientProtocolTrans for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:network.PacketTrans for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:network.PendingConnectionTransform for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:registry.EnchantmentRegisterMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:registry.EntityRegistryMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:registry.EntityRendererRegisterMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:registry.ItemBlockRecipeRegistryMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:registry.ServerCommandManagerMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:registry.SoundsRegistryMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:registry.TileEntityRegistryMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:save_version.WorldInfoMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:StringTranslateAccessor for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:util.BlockAccessor for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:util.BlockMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:util.CraftingManagerInvoker for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:util.DebugAttackTrans for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:util.EntityHumanTrans for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:util.EntityLivestockAccessor for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:util.EntityMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:util.EnumCommandAccessor for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:util.ItemMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:util.ItemStackMixin for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:util.LogTransform for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:util.SkillAccessor for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:util.WorldAccessor for fishmodloader
+[17:18:14] [main/INFO] (fishmodloader) Registering mixin class:util.WorldServerAccessor for fishmodloader
+[17:18:14] [main/DEBUG] (Mixin) Compatibility level JAVA_17 specified by fishmodloader is higher than the maximum level supported by this version of mixin (JAVA_13).
+[17:18:14] [main/INFO] (Mixin) Compatibility level set to JAVA_17
+[17:18:14] [main/DEBUG] (Mixin) Initialising Mixin Platform Manager
+[17:18:14] [main/INFO] (fishmodloader) Starting Minecraft
+[17:18:14] [main/DEBUG] (Mixin) Processing launch tasks for PlatformAgent[MixinPlatformAgentDefault:ContainerHandleURI(file:///C:/Users/niesh/.gradle/caches/modules-2/files-2.1/com.github.MinecraftIsTooEasy/FishModLoader/3.4.3/8f06f64a5c04d49fcb5bf114fcba1283248dc4f1/FishModLoader-3.4.3.jar)]
+[17:18:14] [main/DEBUG] (Mixin) Processing launch tasks for PlatformAgent[MixinPlatformAgentDefault:ContainerHandleURI(file:///C:/Users/niesh/.gradle/caches/modules-2/files-2.1/com.github.MinecraftIsTooEasy/FishModLoader/3.4.3/8f06f64a5c04d49fcb5bf114fcba1283248dc4f1/FishModLoader-3.4.3.jar)]
+[17:18:14] [main/DEBUG] (Mixin) inject() running with 1 agents
+[17:18:14] [main/DEBUG] (Mixin) Processing inject() for PlatformAgent[MixinPlatformAgentDefault:ContainerHandleURI(file:///C:/Users/niesh/.gradle/caches/modules-2/files-2.1/com.github.MinecraftIsTooEasy/FishModLoader/3.4.3/8f06f64a5c04d49fcb5bf114fcba1283248dc4f1/FishModLoader-3.4.3.jar)]
+[17:18:14] [main/DEBUG] (Mixin) Processing inject() for PlatformAgent[MixinPlatformAgentDefault:ContainerHandleURI(file:///C:/Users/niesh/.gradle/caches/modules-2/files-2.1/com.github.MinecraftIsTooEasy/FishModLoader/3.4.3/8f06f64a5c04d49fcb5bf114fcba1283248dc4f1/FishModLoader-3.4.3.jar)]
+[17:18:14] [main/DEBUG] (Mixin) com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.3.5) is taking over from null
+[17:18:14] [main/DEBUG] (Mixin) Registering new injector for @Inject with org.spongepowered.asm.mixin.injection.struct.CallbackInjectionInfo
+[17:18:14] [main/DEBUG] (Mixin) Registering new injector for @ModifyArg with org.spongepowered.asm.mixin.injection.struct.ModifyArgInjectionInfo
+[17:18:14] [main/DEBUG] (Mixin) Registering new injector for @ModifyArgs with org.spongepowered.asm.mixin.injection.struct.ModifyArgsInjectionInfo
+[17:18:14] [main/DEBUG] (Mixin) Registering new injector for @Redirect with org.spongepowered.asm.mixin.injection.struct.RedirectInjectionInfo
+[17:18:14] [main/DEBUG] (Mixin) Registering new injector for @ModifyVariable with org.spongepowered.asm.mixin.injection.struct.ModifyVariableInjectionInfo
+[17:18:14] [main/DEBUG] (Mixin) Registering new injector for @ModifyConstant with org.spongepowered.asm.mixin.injection.struct.ModifyConstantInjectionInfo
+[17:18:15] [main/INFO] (Mixin) Preparing mixins for MixinEnvironment[DEFAULT]
+[17:18:15] [main/INFO] (Mixin) Selecting config fishmodloader
+[17:18:15] [main/INFO] (Mixin) Selecting config extragui.mixins.json
+[17:18:15] [main/INFO] (Mixin) Selecting config fpsplus.mixins.json
+[17:18:15] [main/INFO] (Mixin) Selecting config manylib.mixins.json
+[17:18:15] [main/INFO] (Mixin) Selecting config mixins.modmenu.json
+[17:18:15] [main/INFO] (Mixin) Selecting config rustedironcore.mixins.json
+[17:18:15] [main/INFO] (Mixin) Selecting config glacier.mixins.json
+[17:18:15] [main/INFO] (Mixin) Selecting config useful_set.mixins.json
+[17:18:15] [main/INFO] (Mixin) Selecting config useful_set.client.mixins.json
+[17:18:15] [main/INFO] (Mixin) Preparing fishmodloader (96)
+[17:18:15] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.TileEntityRenderer
+[17:18:15] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.GuiScreen
+[17:18:15] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.ContainerCreative
+[17:18:15] [main/DEBUG] (Mixin) @Mixin target net.minecraft.ContainerCreative is public in fishmodloader:fix.fix_creative_inv.ContainerCreativeMixin and should be specified in value
+[17:18:15] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.SlotCreativeInventory
+[17:18:15] [main/DEBUG] (Mixin) @Mixin target net.minecraft.SlotCreativeInventory is public in fishmodloader:fix.fix_creative_inv.SlotCreativeInvMixin and should be specified in value
+[17:18:15] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.NBTTagCompound
+[17:18:15] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.ServerPlayer
+[17:18:15] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.Item
+[17:18:15] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.Minecraft
+[17:18:15] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.Block
+[17:18:15] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.NetClientHandler
+[17:18:15] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.CraftingManager
+[17:18:15] [main/INFO] (Mixin) Preparing extragui.mixins.json (5)
+[17:18:15] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.GuiContainer
+[17:18:15] [main/INFO] (Mixin) Preparing fpsplus.mixins.json (1)
+[17:18:15] [main/INFO] (Mixin) Preparing manylib.mixins.json (7)
+[17:18:15] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.GuiTextField
+[17:18:15] [main/INFO] (Mixin) Preparing mixins.modmenu.json (8)
+[17:18:15] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.GuiButton
+[17:18:15] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.I18n
+[17:18:15] [main/INFO] (Mixin) Preparing rustedironcore.mixins.json (179)
+[17:18:15] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.BlockBed
+[17:18:15] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.ContainerWorkbench
+[17:18:15] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.EntityVillager
+[17:18:15] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.BiomeDecorator
+[17:18:15] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.ComponentNetherBridgePiece
+[17:18:15] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.MapGenStructureIO
+[17:18:15] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.Gui
+[17:18:15] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.InventoryEffectRenderer
+[17:18:15] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.FontRenderer
+[17:18:16] [main/INFO] (Mixin) Preparing glacier.mixins.json (5)
+[17:18:16] [main/INFO] (Mixin) Preparing useful_set.mixins.json (5)
+[17:18:16] [main/INFO] (Mixin) Preparing useful_set.client.mixins.json (2)
+[17:18:16] [main/DEBUG] (Mixin) Inner class fi/dy/masa/malilib/mixin/GuiIngameMenuMixin$1 in fi/dy/masa/malilib/mixin/GuiIngameMenuMixin on net/minecraft/GuiIngameMenu gets unique name net/minecraft/GuiIngameMenu$Anonymous$5cb99b7a470c413f8b8da435802d11f3
+[17:18:16] [main/DEBUG] (Mixin) Inner class fi/dy/masa/malilib/mixin/GuiMainMenuMixin$1 in fi/dy/masa/malilib/mixin/GuiMainMenuMixin on net/minecraft/GuiMainMenu gets unique name net/minecraft/GuiMainMenu$Anonymous$256333521ea1444888d2585af912472c
+[17:18:16] [main/INFO] (Mixin) Prepared 301 mixins in 1.270 sec (4.2ms avg) (0ms load, 0ms transform, 0ms plugin)
+[17:18:16] [main/INFO] (STDOUT) ClassTinkerers initialized.
+[17:18:16] [main/INFO] (Mixin) Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.3.5).
+[17:18:16] [main/DEBUG] (Mixin) Registering new injector for @SugarWrapper with com.llamalad7.mixinextras.sugar.impl.SugarWrapperInjectionInfo
+[17:18:16] [main/DEBUG] (Mixin) Registering new injector for @FactoryRedirectWrapper with com.llamalad7.mixinextras.wrapper.factory.FactoryRedirectWrapperInjectionInfo
+[17:18:16] [main/DEBUG] (Mixin) Mixing client.ClientMainMixin from rustedironcore.mixins.json into net.minecraft.client.main.Main
+[17:18:16] [main/DEBUG] (Mixin) Mixing entrypoint.ClientEntrypointMixin from fishmodloader into net.minecraft.client.main.Main
+[17:18:16] [main/DEBUG] (Mixin) Renaming synthetic method lambda$injectMain$1(Lnet/fabricmc/api/ModInitializer;)V to mdd312a9$lambda$injectMain$1$0 in fishmodloader:entrypoint.ClientEntrypointMixin
+[17:18:16] [main/DEBUG] (Mixin) Renaming synthetic method lambda$injectMain$0(Lnet/xiaoyu233/fml/config/ConfigRegistry;)V to mdd312a9$lambda$injectMain$0$1 in fishmodloader:entrypoint.ClientEntrypointMixin
+[17:18:16] [main/DEBUG] (Mixin) Mixing fix.FixString from fishmodloader into net.minecraft.Packet
+[17:18:16] [main/DEBUG] (Mixin) Mixing network.PacketTrans from fishmodloader into net.minecraft.Packet
+[17:18:16] [main/DEBUG] (Mixin) Mixing fix.FixCrash2 from fishmodloader into net.minecraft.TexturedQuad
+[17:18:16] [main/DEBUG] (Mixin) Mixing network.Packet2ClientProtocolTrans from fishmodloader into net.minecraft.Packet2ClientProtocol
+[17:18:16] [main/DEBUG] (Mixin) Mixing util.EntityMixin from fishmodloader into net.minecraft.Entity
+[17:18:16] [main/DEBUG] (Mixin) Mixing entity.EntityMixin from rustedironcore.mixins.json into net.minecraft.Entity
+[17:18:16] [main/DEBUG] (Mixin) Mixing fix.FixLongHashMapWorld from fishmodloader into net.minecraft.World
+[17:18:16] [main/DEBUG] (Mixin) Mixing id_extend.WorldMixin from fishmodloader into net.minecraft.World
+[17:18:16] [main/DEBUG] (Mixin) Mixing util.WorldAccessor from fishmodloader into net.minecraft.World
+[17:18:16] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.LongHashMapEntry
+[17:18:17] [main/DEBUG] (Mixin) Mixing fix.FixServerCrash from fishmodloader into net.minecraft.WorldServer
+[17:18:17] [main/DEBUG] (Mixin) Mixing util.WorldServerAccessor from fishmodloader into net.minecraft.WorldServer
+[17:18:17] [main/DEBUG] (Mixin) Mixing world.WorldServerMixin from rustedironcore.mixins.json into net.minecraft.WorldServer
+[17:18:17] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.WeightedRandomItem
+[17:18:17] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.NBTTagCompound
+[17:18:17] [main/DEBUG] (Mixin) Mixing fix.fix_nbt.NBTTagCompoundMixin from fishmodloader into net.minecraft.NBTTagCompound
+[17:18:17] [main/DEBUG] (Mixin) Mixing fix.FixTNT from fishmodloader into net.minecraft.EntityItem
+[17:18:17] [main/DEBUG] (Mixin) Mixing id_extend.EntityItemMixin from fishmodloader into net.minecraft.EntityItem
+[17:18:17] [main/DEBUG] (Mixin) Mixing advancement.EntityItemMixin from rustedironcore.mixins.json into net.minecraft.EntityItem
+[17:18:17] [main/DEBUG] (Mixin) Mixing entity.EntityItemMixin from rustedironcore.mixins.json into net.minecraft.EntityItem
+[17:18:17] [main/DEBUG] (Mixin) Mixing advancement.EntityLivingBaseMixin from rustedironcore.mixins.json into net.minecraft.EntityLivingBase
+[17:18:17] [main/DEBUG] (Mixin) Mixing entity.EntityLivingBaseMixin from rustedironcore.mixins.json into net.minecraft.EntityLivingBase
+[17:18:17] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.PotionEffect
+[17:18:17] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.Material
+[17:18:17] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.Minecraft
+[17:18:17] [main/DEBUG] (Mixin) Mixing fix.FpsUnlimited from fishmodloader into net.minecraft.Minecraft
+[17:18:17] [main/DEBUG] (Mixin) Mixing id_extend.MinecraftMixin from fishmodloader into net.minecraft.Minecraft
+[17:18:17] [main/DEBUG] (Mixin) Mixing MinecraftTrans from fishmodloader into net.minecraft.Minecraft
+[17:18:17] [main/DEBUG] (Mixin) Mixing MinecraftMixin from extragui.mixins.json into net.minecraft.Minecraft
+[17:18:17] [main/DEBUG] (Mixin) Mixing MinecraftMixin from manylib.mixins.json into net.minecraft.Minecraft
+[17:18:17] [main/DEBUG] (Mixin) Mixing MixinMinecraft from mixins.modmenu.json into net.minecraft.Minecraft
+[17:18:17] [main/DEBUG] (Mixin) Mixing client.MinecraftMixin from rustedironcore.mixins.json into net.minecraft.Minecraft
+[17:18:17] [main/DEBUG] (Mixin) Mixing client.MinecraftClientMixin from glacier.mixins.json into net.minecraft.Minecraft
+[17:18:17] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.GuiScreen
+[17:18:17] [main/DEBUG] (Mixin) Mixing fix.ChatFix from fishmodloader into net.minecraft.GuiScreen
+[17:18:17] [main/DEBUG] (Mixin) Mixing GuiScreenMixin from manylib.mixins.json into net.minecraft.GuiScreen
+[17:18:17] [main/DEBUG] (Mixin) Mixing client.gui.GuiScreenMixin from rustedironcore.mixins.json into net.minecraft.GuiScreen
+[17:18:17] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.Gui
+[17:18:17] [main/DEBUG] (Mixin) Mixing client.gui.IGuiMixin from rustedironcore.mixins.json into net.minecraft.Gui
+[17:18:17] [main/DEBUG] (Mixin) Mixing client.MainMenuMixin from fishmodloader into net.minecraft.GuiMainMenu
+[17:18:17] [main/DEBUG] (Mixin) Mixing GuiMainMenuMixin from manylib.mixins.json into net.minecraft.GuiMainMenu
+[17:18:17] [main/DEBUG] (Mixin) Mixing MixinTitleScreen from mixins.modmenu.json into net.minecraft.GuiMainMenu
+[17:18:17] [main/DEBUG] (Mixin) Mixing client.gui.GuiMainMenuMixin from rustedironcore.mixins.json into net.minecraft.GuiMainMenu
+[17:18:17] [main/WARN] (Mixin) Write access to @Mutable @Final field field_96138_a_MITE:Ljava/lang/String; in rustedironcore.mixins.json:client.gui.GuiMainMenuMixin::handler$zmh000$translate_1
+[17:18:17] [main/DEBUG] (Mixin) Mixing client.gui.GuiConnectingMixin from rustedironcore.mixins.json into net.minecraft.GuiConnecting
+[17:18:17] [main/DEBUG] (Mixin) Mixing fix.FixBoundingBoxCheck from fishmodloader into net.minecraft.EntityPlayer
+[17:18:17] [main/DEBUG] (Mixin) Mixing util.EntityHumanTrans from fishmodloader into net.minecraft.EntityPlayer
+[17:18:17] [main/DEBUG] (Mixin) Renaming @Invoker method getExpRequired(I)I to getExpRequired_$md$d312a9$0 in fishmodloader:util.EntityHumanTrans
+[17:18:17] [main/DEBUG] (Mixin) Mixing advancement.EntityPlayerMixin from rustedironcore.mixins.json into net.minecraft.EntityPlayer
+[17:18:17] [main/DEBUG] (Mixin) Mixing entity.player.EntityPlayerMixin from rustedironcore.mixins.json into net.minecraft.EntityPlayer
+[17:18:17] [main/DEBUG] (Mixin) Mixing client.ClientPlayerMixin from fishmodloader into net.minecraft.EntityClientPlayerMP
+[17:18:17] [main/DEBUG] (Mixin) Mixing client.player.EntityClientPlayerMPMixin from rustedironcore.mixins.json into net.minecraft.EntityClientPlayerMP
+[17:18:17] [main/DEBUG] (Mixin) Mixing client.chat.ClientPlayerMixin from rustedironcore.mixins.json into net.minecraft.ClientPlayer
+[17:18:17] [main/DEBUG] (Mixin) Mixing client.player.ClientPlayerMixin from rustedironcore.mixins.json into net.minecraft.ClientPlayer
+[17:18:17] [main/DEBUG] (Mixin) Mixing client.chat.GuiChatMixin from rustedironcore.mixins.json into net.minecraft.GuiChat
+[17:18:18] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.InventoryEffectRenderer
+[17:18:18] [main/DEBUG] (Mixin) Mixing client.gui.InventoryEffectRendererMixin from rustedironcore.mixins.json into net.minecraft.InventoryEffectRenderer
+[17:18:18] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.GuiContainer
+[17:18:18] [main/DEBUG] (Mixin) Mixing GuiContainerMixin from extragui.mixins.json into net.minecraft.GuiContainer
+[17:18:18] [main/DEBUG] (Mixin) Mixing client.gui.GuiContainerMixin from rustedironcore.mixins.json into net.minecraft.GuiContainer
+[17:18:18] [main/DEBUG] (Mixin) Mixing GuiIngameMenuMixin from manylib.mixins.json into net.minecraft.GuiIngameMenu
+[17:18:18] [main/DEBUG] (Mixin) Mixing MixinGameMenu from mixins.modmenu.json into net.minecraft.GuiIngameMenu
+[17:18:18] [main/DEBUG] (Mixin) Mixing ServerMainMixin from rustedironcore.mixins.json into net.minecraft.server.MinecraftServer
+[17:18:18] [main/DEBUG] (Mixin) Mixing entrypoint.ServerEntrypointMixin from fishmodloader into net.minecraft.server.MinecraftServer
+[17:18:18] [main/DEBUG] (Mixin) Renaming synthetic method lambda$injectMain$1(Lnet/fabricmc/api/ModInitializer;)V to mdd312a9$lambda$injectMain$1$0 in fishmodloader:entrypoint.ServerEntrypointMixin
+[17:18:18] [main/DEBUG] (Mixin) Renaming synthetic method lambda$injectMain$0(Lnet/xiaoyu233/fml/config/ConfigRegistry;)V to mdd312a9$lambda$injectMain$0$1 in fishmodloader:entrypoint.ServerEntrypointMixin
+[17:18:18] [main/DEBUG] (Mixin) Mixing MinecraftServerTrans from fishmodloader into net.minecraft.server.MinecraftServer
+[17:18:18] [main/DEBUG] (Mixin) Mixing server.MinecraftServerMixin from rustedironcore.mixins.json into net.minecraft.server.MinecraftServer
+[17:18:18] [main/DEBUG] (Mixin) Mixing MinecraftServerMixin from glacier.mixins.json into net.minecraft.server.MinecraftServer
+[17:18:18] [main/DEBUG] (Mixin) Mixing server.IntegratedServerMixin from rustedironcore.mixins.json into net.minecraft.IntegratedServer
+[17:18:18] [main/DEBUG] (Mixin) Mixing client.ResourceLocationMixin from rustedironcore.mixins.json into net.minecraft.ResourceLocation
+[17:18:18] [main/INFO] (STDOUT) Command line arguments: --assetIndex 1.6.4-MITE-legacy --assetsDir C:\Users\niesh\.gradle\caches\fml-loom\assets\legacy\1.6.4 --version 1.6.4 --username wensc --session 0 --width 854 --height 480
+[17:18:18] [main/INFO] (STDOUT) Missing argument: session
+[17:18:18] [main/INFO] (STDOUT) Attempting to construct "session" argument. Result: session="0"
+[17:18:18] [main/INFO] (moddedmite.rustedironcore.internal.Bootstrap) bootstrap started
+[17:18:18] [main/DEBUG] (Mixin) Mixing id_extend.StatisticMixin from fishmodloader into net.minecraft.StatList
+[17:18:18] [main/DEBUG] (Mixin) Mixing accessor.StatListAccessor from rustedironcore.mixins.json into net.minecraft.StatList
+[17:18:18] [main/DEBUG] (Mixin) Renaming @Accessor method ric$getBlockStatsInitialized()Z to ric$getBlockStatsInitialized_$md$d312a9$0 in rustedironcore.mixins.json:accessor.StatListAccessor
+[17:18:18] [main/DEBUG] (Mixin) Renaming @Accessor method ric$getItemStatsInitialized()Z to ric$getItemStatsInitialized_$md$d312a9$1 in rustedironcore.mixins.json:accessor.StatListAccessor
+[17:18:18] [main/DEBUG] (Mixin) Renaming @Invoker method ric$initUsableStats([Lnet/minecraft/StatBase;Ljava/lang/String;III)[Lnet/minecraft/StatBase; to ric$initUsableStats_$md$d312a9$2 in rustedironcore.mixins.json:accessor.StatListAccessor
+[17:18:18] [main/DEBUG] (Mixin) Renaming @Invoker method ric$initBreakStats([Lnet/minecraft/StatBase;Ljava/lang/String;III)[Lnet/minecraft/StatBase; to ric$initBreakStats_$md$d312a9$3 in rustedironcore.mixins.json:accessor.StatListAccessor
+[17:18:18] [main/DEBUG] (Mixin) Renaming @Invoker method ric$replaceAllSimilarBlocks([Lnet/minecraft/StatBase;)V to ric$replaceAllSimilarBlocks_$md$d312a9$4 in rustedironcore.mixins.json:accessor.StatListAccessor
+[17:18:18] [main/DEBUG] (Mixin) Mixing util.StatListMixin from rustedironcore.mixins.json into net.minecraft.StatList
+[17:18:18] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.Block
+[17:18:18] [main/DEBUG] (Mixin) Mixing id_extend.BlockMixin from fishmodloader into net.minecraft.Block
+[17:18:18] [main/DEBUG] (Mixin) Mixing util.BlockAccessor from fishmodloader into net.minecraft.Block
+[17:18:18] [main/DEBUG] (Mixin) Mixing util.BlockMixin from fishmodloader into net.minecraft.Block
+[17:18:18] [main/DEBUG] (Mixin) Mixing accessor.BlockAccessor from rustedironcore.mixins.json into net.minecraft.Block
+[17:18:18] [main/DEBUG] (Mixin) Mixing block.BlockMixin from rustedironcore.mixins.json into net.minecraft.Block
+[17:18:18] [main/DEBUG] (Mixin) Mixing BlockFlatFaceMixin from useful_set.mixins.json into net.minecraft.Block
+[17:18:18] [main/DEBUG] (Mixin) Mixing block.BlockGravelMixin from rustedironcore.mixins.json into net.minecraft.BlockGravel
+[17:18:18] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.Material
+[17:18:18] [main/DEBUG] (Mixin) Mixing creativetab.CreativeTabsMixin from glacier.mixins.json into net.minecraft.CreativeTabs
+[17:18:18] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.Item
+[17:18:18] [main/DEBUG] (Mixin) Mixing fix.fix_recipe.ItemMixin from fishmodloader into net.minecraft.Item
+[17:18:18] [main/DEBUG] (Mixin) Mixing id_extend.ItemMixin from fishmodloader into net.minecraft.Item
+[17:18:18] [main/DEBUG] (Mixin) Mixing util.ItemMixin from fishmodloader into net.minecraft.Item
+[17:18:18] [main/DEBUG] (Mixin) Mixing accessor.ItemAccessor from rustedironcore.mixins.json into net.minecraft.Item
+[17:18:18] [main/DEBUG] (Mixin) Mixing item.ItemMixin from rustedironcore.mixins.json into net.minecraft.Item
+[17:18:18] [main/DEBUG] (Mixin) Renaming synthetic method lambda$injectBurnTime$1(Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable;Lhuix/glacier/api/extension/item/IFuelItem;)V to mdd312a9$lambda$injectBurnTime$1$0 in rustedironcore.mixins.json:item.ItemMixin
+[17:18:18] [main/DEBUG] (Mixin) Renaming synthetic method lambda$injectHeatLevel$0(Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable;Lhuix/glacier/api/extension/item/IFuelItem;)V to mdd312a9$lambda$injectHeatLevel$0$1 in rustedironcore.mixins.json:item.ItemMixin
+[17:18:18] [main/DEBUG] (Mixin) Mixing fix.FixFallingSand from fishmodloader into net.minecraft.EntityFallingSand
+[17:18:18] [main/DEBUG] (Mixin) Mixing entity.EntityMobMixin from rustedironcore.mixins.json into net.minecraft.EntityMob
+[17:18:19] [main/DEBUG] (Mixin) Mixing registry.TileEntityRegistryMixin from fishmodloader into net.minecraft.TileEntity
+[17:18:19] [main/DEBUG] (Mixin) Mixing block.entity.ITileEntityMixin from rustedironcore.mixins.json into net.minecraft.TileEntity
+[17:18:19] [main/DEBUG] (Mixin) Renaming @Invoker method invokeAddMapping(Ljava/lang/Class;Ljava/lang/String;)V to invokeAddMapping_$md$d312a9$0 in rustedironcore.mixins.json:block.entity.ITileEntityMixin
+[17:18:19] [main/DEBUG] (Mixin) Renaming @Invoker method invokeGetClassToNameMap()Ljava/util/Map; to invokeGetClassToNameMap_$md$d312a9$1 in rustedironcore.mixins.json:block.entity.ITileEntityMixin
+[17:18:19] [main/DEBUG] (Mixin) Mixing block.entity.TileEntityMixin from rustedironcore.mixins.json into net.minecraft.TileEntity
+[17:18:19] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.EnumDirection
+[17:18:19] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.BlockBed
+[17:18:19] [main/DEBUG] (Mixin) Mixing block.BlockBedMixin from rustedironcore.mixins.json into net.minecraft.BlockBed
+[17:18:19] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.AxisAlignedBB
+[17:18:19] [main/DEBUG] (Mixin) Mixing fix.FixAnvilStackCrash from fishmodloader into net.minecraft.BlockAnvil
+[17:18:19] [main/DEBUG] (Mixin) Mixing id_extend.BlockFireMixin from fishmodloader into net.minecraft.BlockFire
+[17:18:19] [main/DEBUG] (Mixin) Mixing block.BlockFireMixin from rustedironcore.mixins.json into net.minecraft.BlockFire
+[17:18:19] [main/DEBUG] (Mixin) Mixing TileEntityFurnaceExtractMixin from useful_set.mixins.json into net.minecraft.TileEntityFurnace
+[17:18:19] [main/DEBUG] (Mixin) Mixing block.entity.TileEntityFurnaceMixin from rustedironcore.mixins.json into net.minecraft.TileEntityFurnace
+[17:18:19] [main/DEBUG] (Mixin) Renaming synthetic method lambda$injectHeatLevel$0(Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable;Lhuix/glacier/api/extension/item/IFusibleItem;)V to mdd312a9$lambda$injectHeatLevel$0$0 in rustedironcore.mixins.json:block.entity.TileEntityFurnaceMixin
+[17:18:19] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.BlockDoor
+[17:18:19] [main/DEBUG] (Mixin) Mixing fix.RedstoneTorchFix from fishmodloader into net.minecraft.BlockRedstoneTorch
+[17:18:19] [main/DEBUG] (Mixin) Mixing advancement.BlockPumpkinMixin from rustedironcore.mixins.json into net.minecraft.BlockPumpkin
+[17:18:19] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.AxisAlignedBB
+[17:18:19] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.ServerPlayer
+[17:18:19] [main/DEBUG] (Mixin) Mixing fix.fix_nbt.ServerPlayerMixin from fishmodloader into net.minecraft.ServerPlayer
+[17:18:19] [main/DEBUG] (Mixin) Mixing entity.player.ServerPlayerMixin from rustedironcore.mixins.json into net.minecraft.ServerPlayer
+[17:18:19] [main/DEBUG] (Mixin) Mixing entity.ServerPlayerMixin from useful_set.mixins.json into net.minecraft.ServerPlayer
+[17:18:19] [main/DEBUG] (Mixin) Mixing advancement.TileEntityBeaconMixin from rustedironcore.mixins.json into net.minecraft.TileEntityBeacon
+[17:18:19] [main/DEBUG] (Mixin) Mixing block.entity.TileEntityBeaconMixin from rustedironcore.mixins.json into net.minecraft.TileEntityBeacon
+[17:18:19] [main/DEBUG] (Mixin) Mixing advancement.BlockSkullMixin from rustedironcore.mixins.json into net.minecraft.BlockSkull
+[17:18:19] [main/DEBUG] (Mixin) Mixing TileEntityHopperLavaMixin from useful_set.mixins.json into net.minecraft.TileEntityHopper
+[17:18:19] [main/DEBUG] (Mixin) Mixing MathHelperMixin from fpsplus.mixins.json into net.minecraft.MathHelper
+[17:18:19] [main/DEBUG] (Mixin) Mixing advancement.ItemBucketMixin from rustedironcore.mixins.json into net.minecraft.ItemBucket
+[17:18:19] [main/DEBUG] (Mixin) Mixing item.ItemBucketMixin from rustedironcore.mixins.json into net.minecraft.ItemBucket
+[17:18:19] [main/DEBUG] (Mixin) Mixing item.ItemBowlMixin from rustedironcore.mixins.json into net.minecraft.ItemBowl
+[17:18:19] [main/DEBUG] (Mixin) Mixing item.ItemNuggetMixin from rustedironcore.mixins.json into net.minecraft.ItemNugget
+[17:18:19] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.ItemIngot
+[17:18:19] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.ItemIngot
+[17:18:19] [main/DEBUG] (Mixin) Mixing api.ItemToolMixin from fishmodloader into net.minecraft.ItemTool
+[17:18:19] [main/DEBUG] (Mixin) Mixing item.ItemToolMixin from rustedironcore.mixins.json into net.minecraft.ItemTool
+[17:18:19] [main/DEBUG] (Mixin) Mixing id_extend.ItemMapMixin from fishmodloader into net.minecraft.ItemMap
+[17:18:19] [main/DEBUG] (Mixin) Mixing id_extend.ItemStackMixin from fishmodloader into net.minecraft.ItemStack
+[17:18:19] [main/DEBUG] (Mixin) Mixing util.ItemStackMixin from fishmodloader into net.minecraft.ItemStack
+[17:18:19] [main/DEBUG] (Mixin) Mixing advancement.ItemStackMixin from rustedironcore.mixins.json into net.minecraft.ItemStack
+[17:18:19] [main/DEBUG] (Mixin) Mixing item.ItemStackMixin from rustedironcore.mixins.json into net.minecraft.ItemStack
+[17:18:19] [main/DEBUG] (Mixin) Mixing util.SkillAccessor from fishmodloader into net.minecraft.Skill
+[17:18:19] [main/DEBUG] (Mixin) Renaming @Invoker method getById(I)Lnet/minecraft/Skill; to getById_$md$d312a9$0 in fishmodloader:util.SkillAccessor
+[17:18:19] [main/DEBUG] (Mixin) Renaming @Invoker method getSkillsByIds(I)[Lnet/minecraft/Skill; to getSkillsByIds_$md$d312a9$1 in fishmodloader:util.SkillAccessor
+[17:18:19] [main/DEBUG] (Mixin) Renaming @Invoker method getByLocalizedName(Ljava/lang/String;Z)Lnet/minecraft/Skill; to getByLocalizedName_$md$d312a9$2 in fishmodloader:util.SkillAccessor
+[17:18:19] [main/DEBUG] (Mixin) Renaming @Invoker method getSkillsString(IZLjava/lang/String;)Ljava/lang/String; to getSkillsString_$md$d312a9$3 in fishmodloader:util.SkillAccessor
+[17:18:19] [main/DEBUG] (Mixin) Renaming @Accessor method getNumSkills()I to getNumSkills_$md$d312a9$4 in fishmodloader:util.SkillAccessor
+[17:18:19] [main/DEBUG] (Mixin) Renaming @Accessor method setNumSkills(I)V to setNumSkills_$md$d312a9$5 in fishmodloader:util.SkillAccessor
+[17:18:20] [main/DEBUG] (Mixin) Mixing accessor.ItemBowAccessor from rustedironcore.mixins.json into net.minecraft.ItemBow
+[17:18:20] [main/DEBUG] (Mixin) Renaming @Accessor method rustedIronCore$getPossibleArrowMaterials()[Lnet/minecraft/Material; to rustedIronCore$getPossibleArrowMaterials_$md$d312a9$0 in rustedironcore.mixins.json:accessor.ItemBowAccessor
+[17:18:20] [main/DEBUG] (Mixin) Renaming @Accessor method rustedIronCore$setPossibleArrowMaterials([Lnet/minecraft/Material;)V to rustedIronCore$setPossibleArrowMaterials_$md$d312a9$1 in rustedironcore.mixins.json:accessor.ItemBowAccessor
+[17:18:20] [main/DEBUG] (Mixin) Renaming @Accessor method rustedIronCore$setBowPullIconNameArray([Ljava/lang/String;)V to rustedIronCore$setBowPullIconNameArray_$md$d312a9$2 in rustedironcore.mixins.json:accessor.ItemBowAccessor
+[17:18:20] [main/DEBUG] (Mixin) Mixing item.ItemBowMixin from rustedironcore.mixins.json into net.minecraft.ItemBow
+[17:18:20] [main/DEBUG] (Mixin) Mixing entity.EntityArrowMixin from rustedironcore.mixins.json into net.minecraft.EntityArrow
+[17:18:20] [main/DEBUG] (Mixin) Mixing item.ItemRockMixin from rustedironcore.mixins.json into net.minecraft.ItemRock
+[17:18:20] [main/DEBUG] (Mixin) Mixing id_extend.PotionMixin from fishmodloader into net.minecraft.Potion
+[17:18:20] [main/DEBUG] (Mixin) Mixing util.PotionMixin from rustedironcore.mixins.json into net.minecraft.Potion
+[17:18:20] [main/INFO] (moddedmite.rustedironcore.internal.Bootstrap) potion bootstrap done
+[17:18:20] [main/DEBUG] (Mixin) Mixing item.ItemArmorMixin from rustedironcore.mixins.json into net.minecraft.ItemArmor
+[17:18:20] [main/DEBUG] (Mixin) Mixing registry.EnchantmentRegisterMixin from fishmodloader into net.minecraft.Enchantment
+[17:18:20] [main/DEBUG] (Mixin) Mixing accessor.EnchantmentAccessor from rustedironcore.mixins.json into net.minecraft.Enchantment
+[17:18:20] [main/DEBUG] (Mixin) Renaming @Accessor method ric$setEnchantmentsBookList([Lnet/minecraft/Enchantment;)V to ric$setEnchantmentsBookList_$md$d312a9$0 in rustedironcore.mixins.json:accessor.EnchantmentAccessor
+[17:18:20] [main/WARN] (Mixin) Write access to @Mutable @Final field enchantmentsBookList:[Lnet/minecraft/Enchantment; in fishmodloader:registry.EnchantmentRegisterMixin::registerDynamicEnchantments
+[17:18:20] [main/DEBUG] (Mixin) Mixing item.ItemDoorMixin from rustedironcore.mixins.json into net.minecraft.ItemDoor
+[17:18:20] [main/DEBUG] (Mixin) Mixing item.ItemBucketMilkMixin from rustedironcore.mixins.json into net.minecraft.ItemBucketMilk
+[17:18:20] [main/DEBUG] (Mixin) Mixing fix.FixMinecart from fishmodloader into net.minecraft.EntityMinecart
+[17:18:20] [main/DEBUG] (Mixin) Mixing advancement.EntityFishHookMixin from rustedironcore.mixins.json into net.minecraft.EntityFishHook
+[17:18:20] [main/DEBUG] (Mixin) Mixing entity.EntityFishHookMixin from rustedironcore.mixins.json into net.minecraft.EntityFishHook
+[17:18:20] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.PotionEffect
+[17:18:20] [main/DEBUG] (Mixin) Mixing advancement.ItemEnderEyeMixin from rustedironcore.mixins.json into net.minecraft.ItemEnderEye
+[17:18:20] [main/DEBUG] (Mixin) Mixing registry.EntityRegistryMixin from fishmodloader into net.minecraft.EntityList
+[17:18:20] [main/DEBUG] (Mixin) Renaming synthetic method lambda$injectClinit$1(Lcom/google/common/collect/ImmutableMap$Builder;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;III)V to mdd312a9$lambda$injectClinit$1$0 in fishmodloader:registry.EntityRegistryMixin
+[17:18:20] [main/DEBUG] (Mixin) Renaming synthetic method lambda$injectClinit$0(Lcom/google/common/collect/ImmutableMap$Builder;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V to mdd312a9$lambda$injectClinit$0$1 in fishmodloader:registry.EntityRegistryMixin
+[17:18:20] [main/DEBUG] (Mixin) Mixing entity.EntityListMixin from rustedironcore.mixins.json into net.minecraft.EntityList
+[17:18:20] [main/DEBUG] (Mixin) Mixing entity.IEntityListMixin from rustedironcore.mixins.json into net.minecraft.EntityList
+[17:18:20] [main/DEBUG] (Mixin) Renaming @Invoker method invokeAddMapping(Ljava/lang/Class;Ljava/lang/String;I)V to invokeAddMapping_$md$d312a9$2 in rustedironcore.mixins.json:entity.IEntityListMixin
+[17:18:20] [main/DEBUG] (Mixin) Mixing fix.fix_minecart.EntityMinecartChestTrans from fishmodloader into net.minecraft.EntityMinecartChest
+[17:18:20] [main/DEBUG] (Mixin) Mixing fix.fix_minecart.EntityMinecartContainerMixin from fishmodloader into net.minecraft.EntityMinecartContainer
+[17:18:20] [main/DEBUG] (Mixin) Mixing advancement.EntityZombieMixin from rustedironcore.mixins.json into net.minecraft.EntityZombie
+[17:18:20] [main/DEBUG] (Mixin) Mixing id_extend.EndermanMixin from fishmodloader into net.minecraft.EntityEnderman
+[17:18:20] [main/DEBUG] (Mixin) Mixing util.EntityLivestockAccessor from fishmodloader into net.minecraft.EntityLivestock
+[17:18:20] [main/DEBUG] (Mixin) Skipping Intrinsic mixin method setFood(F)V for net/minecraft/EntityLivestock
+[17:18:20] [main/DEBUG] (Mixin) Skipping Intrinsic mixin method setWater(F)V for net/minecraft/EntityLivestock
+[17:18:20] [main/DEBUG] (Mixin) Mixing advancement.EntityAnimalMixin from rustedironcore.mixins.json into net.minecraft.EntityAnimal
+[17:18:20] [main/DEBUG] (Mixin) Mixing entity.animal.EntityHorseMixin from rustedironcore.mixins.json into net.minecraft.EntityHorse
+[17:18:20] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.EntityVillager
+[17:18:20] [main/DEBUG] (Mixin) Mixing entity.EntityVillagerMixin from rustedironcore.mixins.json into net.minecraft.EntityVillager
+[17:18:20] [main/DEBUG] (Mixin) Mixing fml.MITEEventsMixin from rustedironcore.mixins.json into net.xiaoyu233.fml.reload.event.MITEEvents
+[17:18:20] [main/INFO] (moddedmite.rustedironcore.internal.Bootstrap) entity bootstrap done
+[17:18:20] [main/DEBUG] (Mixin) Mixing item.ItemCarrotOnAStickMixin from rustedironcore.mixins.json into net.minecraft.ItemCarrotOnAStick
+[17:18:20] [main/DEBUG] (Mixin) Mixing accessor.ItemArrowAccessor from rustedironcore.mixins.json into net.minecraft.ItemArrow
+[17:18:20] [main/DEBUG] (Mixin) Renaming @Accessor method rustedIronCore$setMaterialTypes([Lnet/minecraft/Material;)V to rustedIronCore$setMaterialTypes_$md$d312a9$0 in rustedironcore.mixins.json:accessor.ItemArrowAccessor
+[17:18:20] [main/DEBUG] (Mixin) Mixing item.ItemArrowMixin from rustedironcore.mixins.json into net.minecraft.ItemArrow
+[17:18:20] [main/DEBUG] (Mixin) Mixing item.ItemCoinMixin from rustedironcore.mixins.json into net.minecraft.ItemCoin
+[17:18:21] [main/INFO] (moddedmite.rustedironcore.internal.Bootstrap) item bootstrap done
+[17:18:21] [main/DEBUG] (Mixin) Mixing id_extend.ItemBlockMixin from fishmodloader into net.minecraft.ItemBlock
+[17:18:21] [main/DEBUG] (Mixin) Mixing item.ItemBlockMixin from rustedironcore.mixins.json into net.minecraft.ItemBlock
+[17:18:21] [main/DEBUG] (Mixin) Mixing LocaleLanguageTrans from fishmodloader into net.minecraft.StringTranslate
+[17:18:21] [main/DEBUG] (Mixin) Mixing StringTranslateAccessor from fishmodloader into net.minecraft.StringTranslate
+[17:18:21] [main/DEBUG] (Mixin) Mixing id_extend.ReferenceFileWriterMixin from fishmodloader into net.minecraft.ReferenceFileWriter
+[17:18:21] [main/DEBUG] (Mixin) Mixing util.ReferenceFileWriterMixin from glacier.mixins.json into net.minecraft.ReferenceFileWriter
+[17:18:21] [main/INFO] (moddedmite.rustedironcore.internal.Bootstrap) block bootstrap done
+[17:18:21] [main/INFO] (moddedmite.rustedironcore.internal.Bootstrap) block entity bootstrap done
+[17:18:21] [main/DEBUG] (Mixin) Mixing world.BiomeGenBaseMixin from rustedironcore.mixins.json into net.minecraft.BiomeGenBase
+[17:18:21] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.BiomeDecorator
+[17:18:21] [main/DEBUG] (Mixin) Mixing world.BiomeDecoratorMixin from rustedironcore.mixins.json into net.minecraft.BiomeDecorator
+[17:18:21] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.WeightedRandomItem
+[17:18:21] [main/INFO] (moddedmite.rustedironcore.internal.Bootstrap) biome bootstrap done
+[17:18:21] [main/INFO] (moddedmite.rustedironcore.internal.Bootstrap) bootstrap finished in 2839 millis
+[17:18:21] [main/INFO] (STDOUT) [FPSPlus Ver-B] Rewriting cos & sin with Half-Riven in MathHelper
+[17:18:21] [main/DEBUG] (Mixin) Mixing network.Packet250CustomPayLoadMixin from rustedironcore.mixins.json into net.minecraft.Packet250CustomPayload
+[17:18:21] [main/DEBUG] (Mixin) Mixing client.render.RenderMixin from rustedironcore.mixins.json into net.minecraft.Render
+[17:18:21] [main/DEBUG] (Mixin) Mixing fix.FixCurse from fishmodloader into net.minecraft.Curse
+[17:18:21] [main/DEBUG] (Mixin) Mixing ChatMessageComponentMixin from rustedironcore.mixins.json into net.minecraft.ChatMessageComponent
+[17:18:21] [main/DEBUG] (Mixin) Renaming synthetic method lambda$ric$setTextComponent$7(Lmoddedmite/rustedironcore/api/chat/TextStyle;)Lmoddedmite/rustedironcore/api/chat/TextStyle; to mdd312a9$lambda$ric$setTextComponent$7$0 in rustedironcore.mixins.json:ChatMessageComponentMixin
+[17:18:21] [main/DEBUG] (Mixin) Renaming synthetic method lambda$ric$setTextComponent$6(Lmoddedmite/rustedironcore/api/chat/TextStyle;)Lmoddedmite/rustedironcore/api/chat/TextStyle; to mdd312a9$lambda$ric$setTextComponent$6$1 in rustedironcore.mixins.json:ChatMessageComponentMixin
+[17:18:21] [main/DEBUG] (Mixin) Renaming synthetic method lambda$ric$setTextComponent$5(Lmoddedmite/rustedironcore/api/chat/TextStyle;)Lmoddedmite/rustedironcore/api/chat/TextStyle; to mdd312a9$lambda$ric$setTextComponent$5$2 in rustedironcore.mixins.json:ChatMessageComponentMixin
+[17:18:21] [main/DEBUG] (Mixin) Renaming synthetic method lambda$ric$setTextComponent$4(Lmoddedmite/rustedironcore/api/chat/TextStyle;)Lmoddedmite/rustedironcore/api/chat/TextStyle; to mdd312a9$lambda$ric$setTextComponent$4$3 in rustedironcore.mixins.json:ChatMessageComponentMixin
+[17:18:21] [main/DEBUG] (Mixin) Renaming synthetic method lambda$ric$setFont$3(Lmoddedmite/rustedironcore/api/chat/TextStyle;)Lmoddedmite/rustedironcore/api/chat/TextStyle; to mdd312a9$lambda$ric$setFont$3$4 in rustedironcore.mixins.json:ChatMessageComponentMixin
+[17:18:21] [main/DEBUG] (Mixin) Renaming synthetic method lambda$ric$setHoverEvent$2(Lmoddedmite/rustedironcore/api/chat/TextHoverEvent;Lmoddedmite/rustedironcore/api/chat/TextStyle;)Lmoddedmite/rustedironcore/api/chat/TextStyle; to mdd312a9$lambda$ric$setHoverEvent$2$5 in rustedironcore.mixins.json:ChatMessageComponentMixin
+[17:18:21] [main/DEBUG] (Mixin) Renaming synthetic method lambda$ric$setInsertion$1(Ljava/lang/String;Lmoddedmite/rustedironcore/api/chat/TextStyle;)Lmoddedmite/rustedironcore/api/chat/TextStyle; to mdd312a9$lambda$ric$setInsertion$1$6 in rustedironcore.mixins.json:ChatMessageComponentMixin
+[17:18:21] [main/DEBUG] (Mixin) Renaming synthetic method lambda$ric$setClickEvent$0(Lmoddedmite/rustedironcore/api/chat/ChatClickEvent;Lmoddedmite/rustedironcore/api/chat/TextStyle;)Lmoddedmite/rustedironcore/api/chat/TextStyle; to mdd312a9$lambda$ric$setClickEvent$0$7 in rustedironcore.mixins.json:ChatMessageComponentMixin
+[17:18:21] [main/DEBUG] (Mixin) Mixing MessageComponentSerializerMixin from rustedironcore.mixins.json into net.minecraft.MessageComponentSerializer
+[17:18:21] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.CraftingManager
+[17:18:21] [main/DEBUG] (Mixin) Mixing registry.ItemBlockRecipeRegistryMixin from fishmodloader into net.minecraft.CraftingManager
+[17:18:21] [main/DEBUG] (Mixin) Mixing util.CraftingManagerInvoker from fishmodloader into net.minecraft.CraftingManager
+[17:18:21] [main/DEBUG] (Mixin) Mixing accessor.CraftingManagerAccessor from rustedironcore.mixins.json into net.minecraft.CraftingManager
+[17:18:21] [main/DEBUG] (Mixin) Mixing util.CraftingManagerMixin from rustedironcore.mixins.json into net.minecraft.CraftingManager
+[17:18:21] [main/DEBUG] (Mixin) Skipping Intrinsic mixin method addRecipe(Lnet/minecraft/ItemStack;Z[Ljava/lang/Object;)Lnet/minecraft/ShapedRecipes; for net/minecraft/CraftingManager
+[17:18:21] [main/DEBUG] (Mixin) Skipping Intrinsic mixin method addShapelessRecipe(Lnet/minecraft/ItemStack;Z[Ljava/lang/Object;)Lnet/minecraft/ShapelessRecipes; for net/minecraft/CraftingManager
+[17:18:21] [main/DEBUG] (Mixin) Mixing util.ShapedRecipesMixin from rustedironcore.mixins.json into net.minecraft.ShapedRecipes
+[17:18:21] [main/DEBUG] (Mixin) Mixing fix.fix_recipe.RecipeHelperMixin from fishmodloader into net.minecraft.RecipeHelper
+[17:18:21] [main/DEBUG] (Mixin) Mixing id_extend.RecipeHelperMixin from fishmodloader into net.minecraft.RecipeHelper
+[17:18:21] [main/DEBUG] (Mixin) Mixing util.RecipeHelperMixin from rustedironcore.mixins.json into net.minecraft.RecipeHelper
+[17:18:22] [main/DEBUG] (Mixin) Mixing util.ShapelessRecipesMixin from rustedironcore.mixins.json into net.minecraft.ShapelessRecipes
+[17:18:22] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.RecipeSorter
+[17:18:22] [main/DEBUG] (Mixin) Mixing network.Packet23VehicleSpawnMixin from rustedironcore.mixins.json into net.minecraft.Packet23VehicleSpawn
+[17:18:22] [main/INFO] (fishmodloader) [AW] Widened class: net.minecraft.WeightedRandomChestContent
+[17:18:22] [main/INFO] (moddedmite.rustedironcore.internal.Bootstrap) crafting recipe bootstrap done
+[17:18:22] [main/DEBUG] (Mixin) Mixing util.FurnaceRecipesMixin from rustedironcore.mixins.json into net.minecraft.FurnaceRecipes
+[17:18:22] [main/DEBUG] (Mixin) Mixing util.LogTransform from fishmodloader into net.minecraft.LogAgent
+[17:18:22] [main/DEBUG] (Mixin) Mixing client.AbstractResourcePackMixin from rustedironcore.mixins.json into net.minecraft.AbstractResourcePack
+[17:18:22] [main/DEBUG] (Mixin) Renaming synthetic method lambda$openAliasedResource$1(Ljava/lang/String;Ljava/lang/String;)Z to mdd312a9$lambda$openAliasedResource$1$0 in rustedironcore.mixins.json:client.AbstractResourcePackMixin
+[17:18:22] [main/DEBUG] (Mixin) Renaming synthetic method lambda$findAliasedResource$0(Ljava/lang/String;Ljava/lang/String;)Z to mdd312a9$lambda$findAliasedResource$0$1 in rustedironcore.mixins.json:client.AbstractResourcePackMixin
+[17:18:22] [main/DEBUG] (Mixin) Mixing client.DefaultResourcePackMixin from fishmodloader into net.minecraft.DefaultResourcePack
+[17:18:22] [main/INFO] (STDOUT) Starting minecraft client version 1.6.4-MITE (R196) DEV
+[17:18:22] [main/INFO] (STDOUT) Setting user: wensc
+[17:18:22] [main/INFO] (STDOUT) (Session ID is 0)
+[17:18:22] [main/INFO] (STDOUT) Loading client.properties
+[17:18:22] [main/INFO] (STDOUT) Rendering scheme: MITE 1.6.4
+[17:18:22] [main/INFO] (STDOUT) Completely ignored arguments: [--assetIndex, 1.6.4-MITE-legacy]
+[17:18:22] [Minecraft main thread/DEBUG] (Mixin) Mixing MixinGameSettings from mixins.modmenu.json into net.minecraft.GameSettings
+[17:18:22] [Minecraft main thread/DEBUG] (Mixin) Renaming synthetic method lambda$registerWailaKeybindings$0(I)[Lnet/minecraft/KeyBinding; to mdd312a9$lambda$registerWailaKeybindings$0$0 in mixins.modmenu.json:MixinGameSettings
+[17:18:22] [Minecraft main thread/DEBUG] (Mixin) Mixing client.util.GameSettingsMixin from rustedironcore.mixins.json into net.minecraft.GameSettings
+[17:18:22] [Minecraft main thread/DEBUG] (Mixin) Renaming synthetic method lambda$onKeybindingsInit$0(I)[Lnet/minecraft/KeyBinding; to mdd312a9$lambda$onKeybindingsInit$0$1 in rustedironcore.mixins.json:client.util.GameSettingsMixin
+[17:18:22] [Minecraft main thread/INFO] (STDOUT) LWJGL Version: 2.9.0
+[17:18:23] [Minecraft main thread/DEBUG] (Mixin) Mixing fix.FixRender from fishmodloader into net.minecraft.OpenGlHelper
+[17:18:23] [Minecraft main thread/DEBUG] (Mixin) Mixing client.render.RenderItemMixin from rustedironcore.mixins.json into net.minecraft.RenderItem
+[17:18:23] [Minecraft main thread/DEBUG] (Mixin) Mixing accessor.RenderBlocksAccessor from rustedironcore.mixins.json into net.minecraft.RenderBlocks
+[17:18:23] [Minecraft main thread/DEBUG] (Mixin) Mixing client.render.RenderBlocksMixin from rustedironcore.mixins.json into net.minecraft.RenderBlocks
+[17:18:23] [Minecraft main thread/DEBUG] (Mixin) Mixing client.render.AnimationMetadataSectionSerializerMixin from rustedironcore.mixins.json into net.minecraft.AnimationMetadataSectionSerializer
+[17:18:23] [Minecraft main thread/DEBUG] (Mixin) Mixing client.render.AnimationMetadataSectionMixin from rustedironcore.mixins.json into net.minecraft.AnimationMetadataSection
+[17:18:23] [Minecraft main thread/DEBUG] (Mixin) Mixing client.PackMetadataSectionSerializerMixin from rustedironcore.mixins.json into net.minecraft.PackMetadataSectionSerializer
+[17:18:23] [Minecraft main thread/DEBUG] (Mixin) Mixing world.WorldChunkManagerMixin from rustedironcore.mixins.json into net.minecraft.WorldChunkManager
+[17:18:23] [Minecraft main thread/DEBUG] (Mixin) Mixing client.SimpleResourceManagerMixin from fishmodloader into net.minecraft.SimpleReloadableResourceManager
+[17:18:23] [Minecraft main thread/DEBUG] (Mixin) Mixing client.SimpleReloadableResourceManagerMixin from rustedironcore.mixins.json into net.minecraft.SimpleReloadableResourceManager
+[17:18:23] [Minecraft main thread/DEBUG] (Mixin) Mixing LanguageLoaderTrans from fishmodloader into net.minecraft.Locale
+[17:18:23] [Minecraft main thread/DEBUG] (Mixin) Renaming synthetic method lambda$loadJsonData$0(Ljava/util/Map$Entry;)V to mdd312a9$lambda$loadJsonData$0$0 in fishmodloader:LanguageLoaderTrans
+[17:18:23] [Minecraft main thread/DEBUG] (Mixin) Mixing AccessorTranslationStorage from mixins.modmenu.json into net.minecraft.Locale
+[17:18:23] [Minecraft main thread/INFO] (fishmodloader) [AW] Widened class: net.minecraft.I18n
+[17:18:23] [Minecraft main thread/DEBUG] (Mixin) Mixing AccessorI18n from mixins.modmenu.json into net.minecraft.I18n
+[17:18:23] [Minecraft main thread/DEBUG] (Mixin) Renaming @Accessor method getTranslations()Lnet/minecraft/Locale; to getTranslations_$md$d312a9$0 in mixins.modmenu.json:AccessorI18n
+[17:18:23] [Minecraft main thread/INFO] (STDOUT) Reloading ResourceManager: Default, MITE Resource Pack 1.6.4.zip
+[17:18:23] [Minecraft main thread/DEBUG] (Mixin) Mixing registry.SoundsRegistryMixin from fishmodloader into net.minecraft.SoundManager
+[17:18:23] [Minecraft main thread/DEBUG] (Mixin) Mixing client.audio.SoundManagerMixin from rustedironcore.mixins.json into net.minecraft.SoundManager
+[17:18:23] [Minecraft main thread/DEBUG] (Mixin) Mixing client.audio.SoundsMITEMixin from rustedironcore.mixins.json into net.minecraft.SoundsMITE
+[17:18:24] [Minecraft main thread/INFO] (STDOUT) 
+[17:18:24] [Minecraft main thread/INFO] (STDOUT) SoundsMITE: Loading sounds...
+[17:18:24] [Minecraft main thread/INFO] (STDOUT)  [ok]
+[17:18:24] [Minecraft main thread/DEBUG] (Mixin) Mixing client.render.SimpleTextureMixin from rustedironcore.mixins.json into net.minecraft.SimpleTexture
+[17:18:24] [Thread-4/INFO] (STDOUT) 
+[17:18:24] [Thread-4/INFO] (STDOUT) Starting up SoundSystem...
+[17:18:24] [Minecraft main thread/INFO] (fishmodloader) [AW] Widened class: net.minecraft.FontRenderer
+[17:18:24] [Minecraft main thread/DEBUG] (Mixin) Mixing client.FontRendererMixin from rustedironcore.mixins.json into net.minecraft.FontRenderer
+[17:18:24] [Thread-5/INFO] (STDOUT) Initializing LWJGL OpenAL
+[17:18:24] [Thread-5/INFO] (STDOUT)     (The LWJGL binding of OpenAL.  For more information, see http://www.lwjgl.org)
+[17:18:24] [Minecraft main thread/DEBUG] (Mixin) Mixing client.bootstrap.RenderManagerMixin from rustedironcore.mixins.json into net.minecraft.RenderManager
+[17:18:24] [Minecraft main thread/DEBUG] (Mixin) Mixing registry.EntityRendererRegisterMixin from fishmodloader into net.minecraft.RenderManager
+[17:18:24] [Minecraft main thread/DEBUG] (Mixin) Mixing accessor.RenderManagerAccessor from rustedironcore.mixins.json into net.minecraft.RenderManager
+[17:18:24] [Minecraft main thread/DEBUG] (Mixin) Mixing id_extend.SnowManRendererMixin from fishmodloader into net.minecraft.RenderSnowMan
+[17:18:24] [Minecraft main thread/DEBUG] (Mixin) Mixing id_extend.BipedRendererMixin from fishmodloader into net.minecraft.RenderBiped
+[17:18:24] [Minecraft main thread/DEBUG] (Mixin) Mixing client.render.RenderBipedMixin from rustedironcore.mixins.json into net.minecraft.RenderBiped
+[17:18:24] [Minecraft main thread/DEBUG] (Mixin) Renaming synthetic method lambda$func_82420_a$5(Lnet/minecraft/EntityLiving;Lnet/minecraft/ModelBiped;)V to mdd312a9$lambda$func_82420_a$5$0 in rustedironcore.mixins.json:client.render.RenderBipedMixin
+[17:18:24] [Minecraft main thread/DEBUG] (Mixin) Renaming synthetic method lambda$func_82420_a$4(Lnet/minecraft/ModelBiped;)V to mdd312a9$lambda$func_82420_a$4$1 in rustedironcore.mixins.json:client.render.RenderBipedMixin
+[17:18:24] [Minecraft main thread/DEBUG] (Mixin) Renaming synthetic method lambda$doRenderLiving$3(Lnet/minecraft/ModelBiped;)V to mdd312a9$lambda$doRenderLiving$3$2 in rustedironcore.mixins.json:client.render.RenderBipedMixin
+[17:18:24] [Minecraft main thread/DEBUG] (Mixin) Renaming synthetic method lambda$doRenderLiving$2(Lnet/minecraft/ModelBiped;)V to mdd312a9$lambda$doRenderLiving$2$3 in rustedironcore.mixins.json:client.render.RenderBipedMixin
+[17:18:24] [Minecraft main thread/DEBUG] (Mixin) Renaming synthetic method lambda$doRenderLiving$1(Lnet/minecraft/ModelBiped;)V to mdd312a9$lambda$doRenderLiving$1$4 in rustedironcore.mixins.json:client.render.RenderBipedMixin
+[17:18:24] [Minecraft main thread/DEBUG] (Mixin) Renaming synthetic method lambda$func_130006_a$0(Lnet/minecraft/ItemArmor;I)Lnet/minecraft/ResourceLocation; to mdd312a9$lambda$func_130006_a$0$5 in rustedironcore.mixins.json:client.render.RenderBipedMixin
+[17:18:24] [Minecraft main thread/DEBUG] (Mixin) Mixing id_extend.WitchRendererMixin from fishmodloader into net.minecraft.RenderWitch
+[17:18:24] [Minecraft main thread/DEBUG] (Mixin) Mixing id_extend.PlayerRendererMixin from fishmodloader into net.minecraft.RenderPlayer
+[17:18:24] [Minecraft main thread/DEBUG] (Mixin) Mixing client.render.RenderPlayerMixin from rustedironcore.mixins.json into net.minecraft.RenderPlayer
+[17:18:24] [Minecraft main thread/DEBUG] (Mixin) Renaming synthetic method lambda$func_130009_a$7(Lnet/minecraft/ModelBiped;)V to mdd312a9$lambda$func_130009_a$7$0 in rustedironcore.mixins.json:client.render.RenderPlayerMixin
+[17:18:24] [Minecraft main thread/DEBUG] (Mixin) Renaming synthetic method lambda$func_130009_a$6(Lnet/minecraft/ModelBiped;)V to mdd312a9$lambda$func_130009_a$6$1 in rustedironcore.mixins.json:client.render.RenderPlayerMixin
+[17:18:24] [Minecraft main thread/DEBUG] (Mixin) Renaming synthetic method lambda$func_130009_a$5(Lnet/minecraft/ModelBiped;)V to mdd312a9$lambda$func_130009_a$5$2 in rustedironcore.mixins.json:client.render.RenderPlayerMixin
+[17:18:24] [Minecraft main thread/DEBUG] (Mixin) Renaming synthetic method lambda$func_130009_a$4(Lnet/minecraft/AbstractClientPlayer;Lnet/minecraft/ModelBiped;)V to mdd312a9$lambda$func_130009_a$4$3 in rustedironcore.mixins.json:client.render.RenderPlayerMixin
+[17:18:24] [Minecraft main thread/DEBUG] (Mixin) Renaming synthetic method lambda$func_130009_a$3(Lnet/minecraft/ModelBiped;)V to mdd312a9$lambda$func_130009_a$3$4 in rustedironcore.mixins.json:client.render.RenderPlayerMixin
+[17:18:24] [Minecraft main thread/DEBUG] (Mixin) Renaming synthetic method lambda$func_130009_a$2(Lnet/minecraft/ModelBiped;)V to mdd312a9$lambda$func_130009_a$2$5 in rustedironcore.mixins.json:client.render.RenderPlayerMixin
+[17:18:24] [Minecraft main thread/DEBUG] (Mixin) Renaming synthetic method lambda$func_130009_a$1(Lnet/minecraft/ModelBiped;)V to mdd312a9$lambda$func_130009_a$1$6 in rustedironcore.mixins.json:client.render.RenderPlayerMixin
+[17:18:24] [Minecraft main thread/DEBUG] (Mixin) Renaming synthetic method lambda$setArmorModel$0(Lnet/minecraft/ItemArmor;I)Lnet/minecraft/ResourceLocation; to mdd312a9$lambda$setArmorModel$0$7 in rustedironcore.mixins.json:client.render.RenderPlayerMixin
+[17:18:25] [Minecraft main thread/DEBUG] (Mixin) Mixing client.render.RenderVillagerMixin from rustedironcore.mixins.json into net.minecraft.RenderVillager
+[17:18:25] [Minecraft main thread/DEBUG] (Mixin) Renaming synthetic method lambda$rewrite$0(Lorg/spongepowered/asm/mixin/injection/callback/CallbackInfoReturnable;Lmoddedmite/rustedironcore/villager/VillagerSettings;)V to mdd312a9$lambda$rewrite$0$0 in rustedironcore.mixins.json:client.render.RenderVillagerMixin
+[17:18:25] [Minecraft main thread/DEBUG] (Mixin) Mixing client.render.RenderArrowMixin from rustedironcore.mixins.json into net.minecraft.RenderArrow
+[17:18:25] [Minecraft main thread/DEBUG] (Mixin) Mixing advancement.EntityLightningBoltMixin from rustedironcore.mixins.json into net.minecraft.EntityLightningBolt
+[17:18:25] [Minecraft main thread/DEBUG] (Mixin) Mixing client.render.ItemRendererMixin from rustedironcore.mixins.json into net.minecraft.ItemRenderer
+[17:18:25] [Minecraft main thread/DEBUG] (Mixin) Mixing fix.FpsUnlimit2 from fishmodloader into net.minecraft.EntityRenderer
+[17:18:25] [Minecraft main thread/DEBUG] (Mixin) Mixing client.render.EntityRendererMixin from rustedironcore.mixins.json into net.minecraft.EntityRenderer
+[17:18:25] [Minecraft main thread/DEBUG] (Mixin) Mixing client.render.RenderGlobalMixin from rustedironcore.mixins.json into net.minecraft.RenderGlobal
+[17:18:25] [Minecraft main thread/DEBUG] (Mixin) Mixing client.render.TextureMapMixin from rustedironcore.mixins.json into net.minecraft.TextureMap
+[17:18:25] [Minecraft main thread/DEBUG] (Mixin) Mixing client.render.TextureAtlasSpriteMixin from rustedironcore.mixins.json into net.minecraft.TextureAtlasSprite
+[17:18:26] [Thread-5/INFO] (STDOUT) OpenAL initialized.
+[17:18:26] [Thread-4/INFO] (STDOUT) 
+[17:18:30] [Minecraft main thread/DEBUG] (Mixin) Mixing GuiIngameMixin from extragui.mixins.json into net.minecraft.GuiIngame
+[17:18:30] [Minecraft main thread/DEBUG] (Mixin) Mixing GuiIngameMixin from manylib.mixins.json into net.minecraft.GuiIngame
+[17:18:30] [Minecraft main thread/DEBUG] (Mixin) Mixing client.gui.GuiIngameMixin from rustedironcore.mixins.json into net.minecraft.GuiIngame
+[17:18:30] [Minecraft main thread/DEBUG] (Mixin) Mixing client.chat.GuiNewChatMixin from rustedironcore.mixins.json into net.minecraft.GuiNewChat
+[17:18:30] [Minecraft main thread/INFO] (fishmodloader) [AW] Widened class: net.minecraft.GuiButton
+[17:18:30] [Minecraft main thread/DEBUG] (Mixin) Mixing AccessorButtonWidget from mixins.modmenu.json into net.minecraft.GuiButton
+[17:18:30] [Minecraft main thread/DEBUG] (Mixin) Generating mapped inner class net/minecraft/GuiMainMenu$Anonymous$256333521ea1444888d2585af912472c (originally fi/dy/masa/malilib/mixin/GuiMainMenuMixin$1)
+[17:18:30] [Minecraft main thread/DEBUG] (Mixin) Mixing fix.AllowedCharFix from fishmodloader into net.minecraft.ChatAllowedCharacters
+[17:18:30] [Thread-8/ERROR] (STDOUT) Realms: Server not available!
+[17:18:31] [Minecraft main thread/DEBUG] (Mixin) Mixing fix.WeaponDamageTranslationFix from fishmodloader into net.minecraft.EnchantmentDamage
+[17:18:31] [Minecraft main thread/DEBUG] (Mixin) Mixing fix.EnchantmentPiercingTranslationFix from fishmodloader into net.minecraft.EnchantmentPiercing
+[17:18:31] [Minecraft main thread/DEBUG] (Mixin) Mixing util.EnchantmentHelperMixin from rustedironcore.mixins.json into net.minecraft.EnchantmentHelper
+[17:18:31] [Minecraft main thread/DEBUG] (Mixin) Mixing advancement.EntityAIMateMixin from rustedironcore.mixins.json into net.minecraft.EntityAIMate
+[17:18:31] [Minecraft main thread/DEBUG] (Mixin) Mixing util.EnumCommandAccessor from fishmodloader into net.minecraft.EnumCommand
+[17:18:31] [Minecraft main thread/DEBUG] (Mixin) Renaming @Invoker method get(Ljava/lang/String;)Lnet/minecraft/EnumCommand; to get_$md$d312a9$0 in fishmodloader:util.EnumCommandAccessor
+[17:18:31] [Minecraft main thread/DEBUG] (Mixin) Renaming @Invoker method get(I)Lnet/minecraft/EnumCommand; to get_$md$d312a9$1 in fishmodloader:util.EnumCommandAccessor
+[17:18:31] [Minecraft main thread/INFO] (STDOUT) Writing reference files... [ok]
+
+[17:18:31] [Minecraft main thread/DEBUG] (Mixin) Mixing DedicatedServerMixin from fishmodloader into net.minecraft.DedicatedServer
+[17:18:31] [Minecraft main thread/DEBUG] (Mixin) Mixing server.DedicatedServerMixin from rustedironcore.mixins.json into net.minecraft.DedicatedServer
+[17:18:31] [Minecraft main thread/DEBUG] (Mixin) Mixing server.ServerConfigurationManagerMixin from rustedironcore.mixins.json into net.minecraft.ServerConfigurationManager
+[17:18:33] [Minecraft main thread/DEBUG] (Mixin) Mixing fix.fix_nbt.WorldInfoSharedMixin from fishmodloader into net.minecraft.WorldInfoShared
+[17:18:33] [Minecraft main thread/DEBUG] (Mixin) Mixing save_version.WorldInfoMixin from fishmodloader into net.minecraft.WorldInfoShared
+[17:18:33] [Minecraft main thread/DEBUG] (Mixin) Mixing world.WorldInfoSharedMixin from rustedironcore.mixins.json into net.minecraft.WorldInfoShared
+[17:18:33] [Minecraft main thread/INFO] (fishmodloader) [AW] Widened class: net.minecraft.WorldType
+[17:18:33] [Minecraft main thread/INFO] (fishmodloader) [AW] Widened class: net.minecraft.GuiSlot
+[17:18:34] [Minecraft main thread/INFO] (fishmodloader) [AW] Widened class: net.minecraft.SaveHandler
+[17:18:34] [Minecraft main thread/DEBUG] (Mixin) Mixing registry.ServerCommandManagerMixin from fishmodloader into net.minecraft.ServerCommandManager
+[17:18:34] [Minecraft main thread/DEBUG] (Mixin) Mixing util.ServerCommandManagerMixin from rustedironcore.mixins.json into net.minecraft.ServerCommandManager
+[17:18:34] [Minecraft main thread/DEBUG] (Mixin) Mixing CommandHandlerTrans from fishmodloader into net.minecraft.CommandHandler
+[17:18:34] [Minecraft main thread/DEBUG] (Mixin) Mixing util.CommandHandlerMixin from rustedironcore.mixins.json into net.minecraft.CommandHandler
+[17:18:34] [Minecraft main thread/DEBUG] (Mixin) Renaming synthetic method lambda$retainCommandSource$0(Lcom/llamalad7/mixinextras/injector/wrapoperation/Operation;Lnet/minecraft/ICommand;Lnet/minecraft/ICommandSender;[Ljava/lang/String;)V to mdd312a9$lambda$retainCommandSource$0$0 in rustedironcore.mixins.json:util.CommandHandlerMixin
+[17:18:34] [Server thread/INFO] (STDOUT) Starting integrated minecraft server version 1.6.4
+[17:18:34] [Server thread/INFO] (STDOUT) Generating keypair
+[17:18:34] [Minecraft main thread/INFO] (fishmodloader) [AW] Widened class: net.minecraft.NetClientHandler
+[17:18:34] [Minecraft main thread/DEBUG] (Mixin) Mixing id_extend.NetClientHandlerMixin from fishmodloader into net.minecraft.NetClientHandler
+[17:18:34] [Minecraft main thread/DEBUG] (Mixin) Mixing client.network.NetClientHandlerMixin from rustedironcore.mixins.json into net.minecraft.NetClientHandler
+[17:18:35] [Server thread/DEBUG] (Mixin) Mixing accessor.ScoreboardScoresAccessor from rustedironcore.mixins.json into net.minecraft.Scoreboard
+[17:18:35] [Server thread/DEBUG] (Mixin) Mixing world.WorldProviderUnderworldMixin from rustedironcore.mixins.json into net.minecraft.WorldProviderUnderworld
+[17:18:35] [Server thread/DEBUG] (Mixin) Mixing fix.FixLongHashMap from fishmodloader into net.minecraft.LongHashMap
+[17:18:35] [Server thread/INFO] (fishmodloader) [AW] Widened class: net.minecraft.LongHashMapEntry
+[17:18:35] [Server thread/DEBUG] (Mixin) Mixing world.GenLayerAddIslandMixin from rustedironcore.mixins.json into net.minecraft.GenLayerAddIsland
+[17:18:35] [Server thread/DEBUG] (Mixin) Mixing world.GenLayerAddSnowMixin from rustedironcore.mixins.json into net.minecraft.GenLayerAddSnow
+[17:18:35] [Server thread/DEBUG] (Mixin) Mixing world.GenLayerBiomeMixin from rustedironcore.mixins.json into net.minecraft.GenLayerBiome
+[17:18:35] [Server thread/DEBUG] (Mixin) Renaming synthetic method lambda$addBiomes$0(I)[Lnet/minecraft/BiomeGenBase; to mdd312a9$lambda$addBiomes$0$0 in rustedironcore.mixins.json:world.GenLayerBiomeMixin
+[17:18:35] [Server thread/INFO] (fishmodloader) [AW] Widened class: net.minecraft.WorldType
+[17:18:35] [Server thread/DEBUG] (Mixin) Mixing world.GenLayerHillsMixin from rustedironcore.mixins.json into net.minecraft.GenLayerHills
+[17:18:35] [Server thread/DEBUG] (Mixin) Mixing fix.FixAntiCheat from fishmodloader into net.minecraft.AnvilChunkLoader
+[17:18:35] [Server thread/DEBUG] (Mixin) Mixing id_extend.ChunkRegionLoaderMixin from fishmodloader into net.minecraft.AnvilChunkLoader
+[17:18:35] [Server thread/DEBUG] (Mixin) Mixing chunk.ChunkProviderServerMixin from rustedironcore.mixins.json into net.minecraft.ChunkProviderServer
+[17:18:35] [Server thread/DEBUG] (Mixin) Mixing id_extend.ChunkMixin from fishmodloader into net.minecraft.Chunk
+[17:18:35] [Server thread/DEBUG] (Mixin) Mixing advancement.ChunkProviderGenerateMixin from rustedironcore.mixins.json into net.minecraft.ChunkProviderGenerate
+[17:18:35] [Server thread/DEBUG] (Mixin) Mixing chunk.ChunkProviderGenerateMixin from rustedironcore.mixins.json into net.minecraft.ChunkProviderGenerate
+[17:18:35] [Server thread/DEBUG] (Mixin) Mixing world.structure.MapGenStrongholdMixin from rustedironcore.mixins.json into net.minecraft.MapGenStronghold
+[17:18:35] [Server thread/DEBUG] (Mixin) Renaming synthetic method lambda$addBiomes$0(I)[Lnet/minecraft/BiomeGenBase; to mdd312a9$lambda$addBiomes$0$0 in rustedironcore.mixins.json:world.structure.MapGenStrongholdMixin
+[17:18:35] [Server thread/DEBUG] (Mixin) Mixing world.structure.MapGenVillageMixin from rustedironcore.mixins.json into net.minecraft.MapGenVillage
+[17:18:35] [Server thread/WARN] (Mixin) Write access to @Mutable @Final field villageSpawnBiomes:Ljava/util/List; in rustedironcore.mixins.json:world.structure.MapGenVillageMixin::handler$zla008$onClinit
+[17:18:35] [Server thread/DEBUG] (Mixin) Mixing entity.sync.EntityTrackerMixin from rustedironcore.mixins.json into net.minecraft.EntityTracker
+[17:18:35] [Server thread/DEBUG] (Mixin) Mixing chunk.ChunkProviderHellMixin from rustedironcore.mixins.json into net.minecraft.ChunkProviderHell
+[17:18:35] [Server thread/DEBUG] (Mixin) Mixing chunk.ChunkProviderEndMixin from rustedironcore.mixins.json into net.minecraft.ChunkProviderEnd
+[17:18:35] [Server thread/DEBUG] (Mixin) Mixing chunk.ChunkProviderUnderworldMixin from rustedironcore.mixins.json into net.minecraft.ChunkProviderUnderworld
+[17:18:35] [Server thread/INFO] (STDOUT) Preparing start region for level 0
+[17:18:35] [Server thread/DEBUG] (Mixin) Mixing id_extend.ChunkSectionMixin from fishmodloader into net.minecraft.ExtendedBlockStorage
+[17:18:36] [Server thread/INFO] (fishmodloader) [AW] Widened class: net.minecraft.MapGenStructureIO
+[17:18:36] [Server thread/DEBUG] (Mixin) Mixing world.structure.MapGenStructureIOMixin from rustedironcore.mixins.json into net.minecraft.MapGenStructureIO
+[17:18:36] [Server thread/DEBUG] (Mixin) Mixing world.structure.WorldGenMineshaftPiecesMixin from rustedironcore.mixins.json into net.minecraft.StructureMineshaftPieces
+[17:18:36] [Server thread/DEBUG] (Mixin) Renaming synthetic method lambda$addLoot$0(I)[Lnet/minecraft/WeightedRandomChestContent; to mdd312a9$lambda$addLoot$0$0 in rustedironcore.mixins.json:world.structure.WorldGenMineshaftPiecesMixin
+[17:18:36] [Server thread/INFO] (fishmodloader) [AW] Widened class: net.minecraft.WeightedRandomChestContent
+[17:18:36] [Server thread/WARN] (Mixin) Write access to @Mutable @Final field mineshaftChestContents:[Lnet/minecraft/WeightedRandomChestContent; in rustedironcore.mixins.json:world.structure.WorldGenMineshaftPiecesMixin::handler$zlc005$addLoot
+[17:18:36] [Server thread/DEBUG] (Mixin) Mixing world.structure.ComponentSmithMixin from rustedironcore.mixins.json into net.minecraft.ComponentVillageHouse2
+[17:18:36] [Server thread/DEBUG] (Mixin) Renaming synthetic method lambda$modifyLoot$0(I)[Lnet/minecraft/WeightedRandomChestContent; to mdd312a9$lambda$modifyLoot$0$0 in rustedironcore.mixins.json:world.structure.ComponentSmithMixin
+[17:18:36] [Server thread/WARN] (Mixin) Write access to @Mutable @Final field villageBlacksmithChestContents:[Lnet/minecraft/WeightedRandomChestContent; in rustedironcore.mixins.json:world.structure.ComponentSmithMixin::handler$zkl000$modifyLoot
+[17:18:36] [Server thread/INFO] (fishmodloader) [AW] Widened class: net.minecraft.ComponentNetherBridgePiece
+[17:18:36] [Server thread/DEBUG] (Mixin) Mixing world.structure.ComponentNetherBridgePieceMixin from rustedironcore.mixins.json into net.minecraft.ComponentNetherBridgePiece
+[17:18:36] [Server thread/DEBUG] (Mixin) Renaming synthetic method lambda$addLoot$0(I)[Lnet/minecraft/WeightedRandomChestContent; to mdd312a9$lambda$addLoot$0$0 in rustedironcore.mixins.json:world.structure.ComponentNetherBridgePieceMixin
+[17:18:36] [Server thread/WARN] (Mixin) Write access to @Mutable @Final field field_111019_a:[Lnet/minecraft/WeightedRandomChestContent; in rustedironcore.mixins.json:world.structure.ComponentNetherBridgePieceMixin::handler$zkk001$addLoot
+[17:18:36] [Server thread/DEBUG] (Mixin) Mixing world.structure.ComponentStrongholdRoomCrossingMixin from rustedironcore.mixins.json into net.minecraft.ComponentStrongholdRoomCrossing
+[17:18:36] [Server thread/DEBUG] (Mixin) Renaming synthetic method lambda$addLoot$0(I)[Lnet/minecraft/WeightedRandomChestContent; to mdd312a9$lambda$addLoot$0$0 in rustedironcore.mixins.json:world.structure.ComponentStrongholdRoomCrossingMixin
+[17:18:36] [Server thread/WARN] (Mixin) Write access to @Mutable @Final field strongholdRoomCrossingChestContents:[Lnet/minecraft/WeightedRandomChestContent; in rustedironcore.mixins.json:world.structure.ComponentStrongholdRoomCrossingMixin::handler$zkn003$addLoot
+[17:18:36] [Server thread/DEBUG] (Mixin) Mixing world.structure.WorldGenStrongholdChestCorridorMixin from rustedironcore.mixins.json into net.minecraft.ComponentStrongholdChestCorridor
+[17:18:36] [Server thread/DEBUG] (Mixin) Renaming synthetic method lambda$addLoot$0(I)[Lnet/minecraft/WeightedRandomChestContent; to mdd312a9$lambda$addLoot$0$0 in rustedironcore.mixins.json:world.structure.WorldGenStrongholdChestCorridorMixin
+[17:18:36] [Server thread/WARN] (Mixin) Write access to @Mutable @Final field strongholdChestContents:[Lnet/minecraft/WeightedRandomChestContent; in rustedironcore.mixins.json:world.structure.WorldGenStrongholdChestCorridorMixin::handler$zld006$addLoot
+[17:18:36] [Server thread/DEBUG] (Mixin) Mixing world.structure.ComponentStrongholdLibraryMixin from rustedironcore.mixins.json into net.minecraft.ComponentStrongholdLibrary
+[17:18:36] [Server thread/DEBUG] (Mixin) Renaming synthetic method lambda$addLoot$0(I)[Lnet/minecraft/WeightedRandomChestContent; to mdd312a9$lambda$addLoot$0$0 in rustedironcore.mixins.json:world.structure.ComponentStrongholdLibraryMixin
+[17:18:36] [Server thread/WARN] (Mixin) Write access to @Mutable @Final field strongholdLibraryChestContents:[Lnet/minecraft/WeightedRandomChestContent; in rustedironcore.mixins.json:world.structure.ComponentStrongholdLibraryMixin::handler$zkm002$addLoot
+[17:18:36] [Server thread/DEBUG] (Mixin) Mixing world.structure.ComponentDesertPyramidMixin from rustedironcore.mixins.json into net.minecraft.ComponentScatteredFeatureDesertPyramid
+[17:18:36] [Server thread/DEBUG] (Mixin) Renaming synthetic method lambda$addLoot$0(I)[Lnet/minecraft/WeightedRandomChestContent; to mdd312a9$lambda$addLoot$0$0 in rustedironcore.mixins.json:world.structure.ComponentDesertPyramidMixin
+[17:18:36] [Server thread/WARN] (Mixin) Write access to @Mutable @Final field itemsToGenerateInTemple:[Lnet/minecraft/WeightedRandomChestContent; in rustedironcore.mixins.json:world.structure.ComponentDesertPyramidMixin::handler$zkj000$addLoot
+[17:18:36] [Server thread/DEBUG] (Mixin) Mixing world.structure.WorldGenJungleTempleMixin from rustedironcore.mixins.json into net.minecraft.ComponentScatteredFeatureJunglePyramid
+[17:18:36] [Server thread/DEBUG] (Mixin) Renaming synthetic method lambda$addLoot$0(I)[Lnet/minecraft/WeightedRandomChestContent; to mdd312a9$lambda$addLoot$0$0 in rustedironcore.mixins.json:world.structure.WorldGenJungleTempleMixin
+[17:18:36] [Server thread/WARN] (Mixin) Write access to @Mutable @Final field junglePyramidsChestContents:[Lnet/minecraft/WeightedRandomChestContent; in rustedironcore.mixins.json:world.structure.WorldGenJungleTempleMixin::handler$zlb004$addLoot
+[17:18:36] [Server thread/DEBUG] (Mixin) Mixing world.structure.WorldGenWitchHutMixin from rustedironcore.mixins.json into net.minecraft.ComponentScatteredFeatureSwampHut
+[17:18:36] [Server thread/DEBUG] (Mixin) Renaming synthetic method lambda$addLoot$0(I)[Lnet/minecraft/WeightedRandomChestContent; to mdd312a9$lambda$addLoot$0$0 in rustedironcore.mixins.json:world.structure.WorldGenWitchHutMixin
+[17:18:36] [Server thread/WARN] (Mixin) Write access to @Mutable @Final field chest_contents:[Lnet/minecraft/WeightedRandomChestContent; in rustedironcore.mixins.json:world.structure.WorldGenWitchHutMixin::handler$zle007$addLoot
+[17:18:36] [Server thread/DEBUG] (Mixin) Mixing id_extend.PacketMultiBlockChangeMixin from fishmodloader into net.minecraft.Packet97MultiBlockChange
+[17:18:36] [Server thread/DEBUG] (Mixin) Mixing client.gui.PacketOpenWindowMixin from useful_set.client.mixins.json into net.minecraft.Packet100OpenWindow
+[17:18:36] [Server thread/DEBUG] (Mixin) Mixing entity.sync.EntityTrackerEntryMixin from rustedironcore.mixins.json into net.minecraft.EntityTrackerEntry
+[17:18:36] [Server thread/INFO] (STDOUT) Preparing spawn area: 0%
+[17:18:37] [Server thread/INFO] (STDOUT) Preparing spawn area: 31%
+[17:18:38] [Server thread/INFO] (STDOUT) Preparing spawn area: 84%
+[17:18:39] [Server thread/INFO] (moddedmite.rustedironcore.internal.advancement.AdvancementManager) Loaded 0 JSON advancements
+[17:18:39] [Minecraft main thread/INFO] (fishmodloader) [AW] Widened class: net.minecraft.ContainerWorkbench
+[17:18:39] [Minecraft main thread/DEBUG] (Mixin) Mixing container.ContainerWorkBenchMixin from rustedironcore.mixins.json into net.minecraft.ContainerWorkbench
+[17:18:39] [Minecraft main thread/DEBUG] (Mixin) Mixing util.FoodStatsMixin from rustedironcore.mixins.json into net.minecraft.FoodStats
+[17:18:39] [Minecraft main thread/DEBUG] (Mixin) Mixing client.player.PlayerControllerMPMixin from rustedironcore.mixins.json into net.minecraft.PlayerControllerMP
+[17:18:40] [Server thread/DEBUG] (Mixin) Mixing container.ContainerMerchantMixin from rustedironcore.mixins.json into net.minecraft.ContainerMerchant
+[17:18:40] [Server thread/DEBUG] (Mixin) Mixing advancement.ContainerEnchantmentMixin from rustedironcore.mixins.json into net.minecraft.ContainerEnchantment
+[17:18:40] [Server thread/DEBUG] (Mixin) Mixing container.ContainerEnchantmentMixin from rustedironcore.mixins.json into net.minecraft.ContainerEnchantment
+[17:18:40] [Server thread/DEBUG] (Mixin) Mixing InventoryPlayerLavaMixin from useful_set.mixins.json into net.minecraft.InventoryPlayer
+[17:18:40] [Server thread/DEBUG] (Mixin) Mixing container.SlotCraftingMixin from rustedironcore.mixins.json into net.minecraft.SlotCrafting
+[17:18:40] [Server thread/DEBUG] (Mixin) Mixing util.SlotCraftingMixin from rustedironcore.mixins.json into net.minecraft.SlotCrafting
+[17:18:40] [Server thread/DEBUG] (Mixin) Renaming synthetic method lambda$onPickupFromSlot$0(Lnet/minecraft/ItemStack;Lmoddedmite/rustedironcore/api/event/events/CraftingRecipeRegisterEvent$ConsumeRule;)Z to mdd312a9$lambda$onPickupFromSlot$0$0 in rustedironcore.mixins.json:util.SlotCraftingMixin
+[17:18:40] [Server thread/INFO] (STDOUT) Player NBT checksum validation, comparing 2051392141 vs 2051392141 (R196 used)
+[17:18:40] [Server thread/INFO] (fishmodloader) [AW] Widened class: net.minecraft.EnumInsulinResistanceLevel
+[17:18:40] [Server thread/INFO] (STDOUT) wensc[/127.0.0.1:0] logged in with entity id 140 at (-80.06721470437064, 65.0, -74.07283036421036)
+[17:18:40] [Server thread/DEBUG] (Mixin) Mixing network.NetServerHandlerMixin from rustedironcore.mixins.json into net.minecraft.NetServerHandler
+[17:18:40] [Server thread/INFO] (STDOUT) wensc 加入了游戏
+[17:18:40] [Minecraft main thread/DEBUG] (Mixin) Mixing chunk.ChunkProviderClientMixin from rustedironcore.mixins.json into net.minecraft.ChunkProviderClient
+[17:18:40] [Server thread/DEBUG] (Mixin) Mixing util.DebugAttackTrans from fishmodloader into net.minecraft.DebugAttack
+[17:18:40] [Minecraft main thread/DEBUG] (Mixin) Mixing GuiRepairMixin from extragui.mixins.json into net.minecraft.GuiRepair
+[17:18:40] [Minecraft main thread/DEBUG] (Mixin) Mixing GuiFurnaceMixin from extragui.mixins.json into net.minecraft.GuiFurnace
+[17:18:40] [Minecraft main thread/DEBUG] (Mixin) Mixing client.gui.GuiScreenBookMixin from rustedironcore.mixins.json into net.minecraft.GuiScreenBook
+[17:18:40] [Minecraft main thread/DEBUG] (Mixin) Mixing client.gui.GuiCraftingMixin from rustedironcore.mixins.json into net.minecraft.GuiCrafting
+[17:18:40] [Minecraft main thread/INFO] (STDOUT) Setting up custom skins
+[17:18:40] [Minecraft main thread/DEBUG] (Mixin) Mixing fix.skin.SkinFixTransform from fishmodloader into net.minecraft.ThreadDownloadImageData
+[17:18:40] [Minecraft main thread/DEBUG] (Mixin) Mixing fix.skin.ThreadDownloadImageDataAccessor from fishmodloader into net.minecraft.ThreadDownloadImageData
+[17:18:41] [Minecraft main thread/INFO] (STDOUT) [Client] Long time processing packet (delay=1093ms, packet id=1)
+[17:18:41] [Server thread/INFO] (STDOUT) [Server] Long time processing packet (delay=11ms, packet id=13)
+[17:18:41] [Minecraft main thread/INFO] (STDOUT) [Client] Long time processing packet (delay=168ms, packet id=13)
+[17:18:41] [Minecraft main thread/INFO] (STDOUT) [Client] Long time processing packet (delay=5ms, packet id=24)
+[17:18:41] [Minecraft main thread/INFO] (STDOUT) [Client] Long time processing packet (delay=36ms, packet id=56)
+[17:18:41] [Minecraft main thread/INFO] (STDOUT) [Client] Long time processing packet (delay=7ms, packet id=56)
+[17:18:41] [Server thread/INFO] (STDOUT) wensc sent a master hash that validated
+[17:18:41] [Minecraft main thread/INFO] (STDOUT) [Client] Long time processing packet (delay=29ms, packet id=56)
+[17:18:41] [Server thread/INFO] (STDOUT) wensc sent a master hash that validated
+[17:18:42] [Minecraft main thread/INFO] (fishmodloader) [AW] Widened class: net.minecraft.TileEntityRenderer
+[17:18:42] [Minecraft main thread/DEBUG] (Mixin) Mixing client.bootstrap.TileEntityRendererMixin from rustedironcore.mixins.json into net.minecraft.TileEntityRenderer
+[17:18:42] [Minecraft main thread/DEBUG] (Mixin) Mixing client.TileEntityRendererMixin from fishmodloader into net.minecraft.TileEntityRenderer
+[17:18:42] [Minecraft main thread/DEBUG] (Mixin) Mixing accessor.TileEntityRendererAccessor from rustedironcore.mixins.json into net.minecraft.TileEntityRenderer
+[17:18:42] [Minecraft main thread/DEBUG] (Mixin) Mixing client.TileEntityRendererPipeMixin from useful_set.client.mixins.json into net.minecraft.TileEntityRenderer
+[17:18:42] [Minecraft main thread/INFO] (STDOUT) [Client] Long time processing packet (delay=6ms, packet id=56)
+[17:18:42] [Minecraft main thread/INFO] (STDOUT) [Client] Long time processing packet (delay=5ms, packet id=85)
+[17:18:43] [Minecraft main thread/INFO] (STDOUT) [Client] Long time processing packet (delay=10ms, packet id=56)
+[17:18:44] [Minecraft main thread/INFO] (STDOUT) [Client] Long time processing packet (delay=9ms, packet id=62)
+[17:18:44] [Minecraft main thread/INFO] (STDOUT) [Client] Long time processing packet (delay=9ms, packet id=62)
+[17:18:44] [Minecraft main thread/INFO] (STDOUT) [Client] Long time processing packet (delay=15ms, packet id=62)
+[17:18:46] [Minecraft main thread/INFO] (STDOUT) [Client] Long time processing packet (delay=7ms, packet id=62)
+[17:18:49] [Minecraft main thread/INFO] (fishmodloader) [AW] Widened class: net.minecraft.GuiTextField
+[17:18:49] [Minecraft main thread/DEBUG] (Mixin) Mixing GuiTextFieldMixin from manylib.mixins.json into net.minecraft.GuiTextField
+[17:18:49] [Minecraft main thread/DEBUG] (Mixin) Mixing MixinTextFieldWidget from mixins.modmenu.json into net.minecraft.GuiTextField
+[17:18:49] [Minecraft main thread/DEBUG] (Mixin) Mixing client.gui.GuiTextFieldAccessor from rustedironcore.mixins.json into net.minecraft.GuiTextField
+[17:18:49] [Minecraft main thread/DEBUG] (Mixin) Mixing client.gui.GuiTextFieldMixin from rustedironcore.mixins.json into net.minecraft.GuiTextField
+[17:18:49] [Minecraft main thread/WARN] (Mod Menu | FishMod) Warning! Mod fpsplus has a broken icon, loading default icon
+[17:18:49] [Server thread/INFO] (STDOUT) Saving and pausing game...
+[17:18:49] [Server thread/INFO] (STDOUT) writeChunkToNBT: skipping wensc (UUID=edc3226a-d3ec-45f6-83fb-1d821824fd8b) in Overworld because it is not supposed to be written to chunk NBT
+[17:18:50] [Minecraft main thread/INFO] (STDOUT) [Client] Long time processing packet (delay=7ms, packet id=62)
+[17:18:51] [Minecraft main thread/DEBUG] (Mixin) Mixing client.gui.GuiAchievementsMixin from rustedironcore.mixins.json into net.minecraft.GuiAchievements
+[17:18:51] [Minecraft main thread/DEBUG] (Mixin) Mixing fix.fix_creative_inv.GuiCreativeMixin from fishmodloader into net.minecraft.GuiContainerCreative
+[17:18:51] [Minecraft main thread/DEBUG] (Mixin) Mixing client.gui.GuiContainerCreativeMixin from glacier.mixins.json into net.minecraft.GuiContainerCreative
+[17:18:51] [Minecraft main thread/INFO] (fishmodloader) [AW] Widened class: net.minecraft.ContainerCreative
+[17:18:51] [Minecraft main thread/DEBUG] (Mixin) Mixing fix.fix_creative_inv.ContainerCreativeMixin from fishmodloader into net.minecraft.ContainerCreative
+[17:18:55] [Server thread/INFO] (STDOUT) [Server] Long time processing packet (delay=6ms, packet id=81)
+[17:18:55] [Minecraft main thread/INFO] (STDOUT) [Client] Long time processing packet (delay=164ms, packet id=100)
+[17:19:06] [Server thread/INFO] (STDOUT) 褐色史莱姆 (id=1916) hit by fall taking 12.2 raw damage vs 0.0 protection, resulting in a loss of 12.2 health: 1.0->0.0

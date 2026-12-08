@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "environment": "CLIENT",
+  "package": "cn.wensc.mitemod.usefulset.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "target": "DEFAULT",
+  "minVersion": "0.8.3",
+  "mixins": [
+    "client.gui.PacketOpenWindowMixin",
+    "client.TileEntityRendererPipeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

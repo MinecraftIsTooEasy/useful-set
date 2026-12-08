@@ -1,0 +1,223 @@
+Normal Cube
+-----------
+Block[1] 石头: true
+Block[2] 草方块: true
+Block[3] 泥土: true
+Block[4] 圆石: true
+Block[5] 木板: true
+Block[6] 树苗: false
+Block[7] 基岩: true
+Block[8] 水 (moving): false
+Block[9] 水 (still): false
+Block[10] 岩浆 (moving): false
+Block[11] 岩浆 (still): false
+Block[12] Sand: true
+Block[13] 沙砾: true
+Block[14] 金矿石: true
+Block[15] 铁矿石: true
+Block[16] 煤矿石: true
+Block[17] 木头 (log): true
+Block[18] 树叶: false
+Block[19] 海绵: true
+Block[20] 玻璃: false
+Block[21] 青金石矿石: true
+Block[22] 青金石块: true
+Block[23] 发射器: true
+Block[24] 沙石: true
+Block[25] 音符盒: true
+Block[26] 床: false
+Block[27] 动力铁轨: false
+Block[28] 探测铁轨: false
+Block[29] 粘性活塞: false
+Block[30] 蜘蛛网: false
+Block[31] 草 (tall): false
+Block[32] 枯死的灌木: false
+Block[33] 活塞: false
+Block[34] 伸出的活塞臂 (extension): false
+Block[35] 羊毛: true
+Block[36] 活塞移动 (moving): false
+Block[37] 蒲公英: false
+Block[38] Flower: false
+Block[39] 蘑菇 (brown, small): false
+Block[40] 蘑菇 (red, small): false
+Block[41] 金块: true
+Block[42] 铁块: true
+Block[43] 石台阶 (double): true
+Block[44] 石台阶 (single): false
+Block[45] 砖块: true
+Block[46] TNT: true
+Block[47] 书架: true
+Block[48] 苔石: true
+Block[49] 黑曜石: true
+Block[50] 火把: false
+Block[51] 火: false
+Block[52] 刷怪箱: false
+Block[53] 橡木楼梯: false
+Block[54] 箱子: false
+Block[55] 红石粉: false
+Block[56] 钻石矿石: true
+Block[57] 钻石块: true
+Block[58] 工作台: true
+Block[59] 小麦 (living): false
+Block[60] 耕地: false
+Block[61] 石熔炉 (idle): true
+Block[62] 石熔炉 (active): true
+Block[63] 告示牌 (standing): false
+Block[64] 木门: false
+Block[65] 梯子: false
+Block[66] 铁轨: false
+Block[67] 石楼梯: false
+Block[68] 告示牌 (mounted): false
+Block[69] 拉杆: false
+Block[70] 压力板 (stone): false
+Block[71] 铁门: false
+Block[72] 压力板 (wood): false
+Block[73] 红石矿石 (unlit): true
+Block[74] 红石矿石 (lit): true
+Block[75] 红石火把 (unlit): false
+Block[76] 红石火把 (lit): false
+Block[77] 按钮 (stone): false
+Block[78] 雪 (thin): false
+Block[79] 冰: false
+Block[80] 雪 (block): true
+Block[81] 仙人掌: false
+Block[82] 粘土块: true
+Block[83] 甘蔗: false
+Block[84] 唱片机: true
+Block[85] 栅栏: false
+Block[86] 南瓜: true
+Block[87] 地狱岩: true
+Block[88] 灵魂沙: true
+Block[89] 荧石: true
+Block[90] 传送门: false
+Block[91] 南瓜灯: true
+Block[92] 蛋糕: false
+Block[93] 红石中继器 (idle): false
+Block[94] 红石中继器 (active): false
+Block[95] 地幔: true
+Block[96] 活板门: false
+Block[97] 蠹虫石砖: true
+Block[98] 石砖: true
+Block[99] 蘑菇 (brown, giant): true
+Block[100] 蘑菇 (red, giant): true
+Block[101] 铁栏杆: false
+Block[102] 玻璃板: false
+Block[103] 西瓜: true
+Block[104] 茎 (pumpkin): false
+Block[105] 茎 (melon): false
+Block[106] 藤蔓: false
+Block[107] 栅栏门: false
+Block[108] 砖楼梯: false
+Block[109] 石砖楼梯: false
+Block[110] 菌丝: true
+Block[111] 睡莲: false
+Block[112] 地狱砖块: true
+Block[113] 地狱砖栅栏: false
+Block[114] 地狱砖楼梯: false
+Block[115] 地狱疣: false
+Block[116] 附魔台 (diamond): false
+Block[117] 酿造台: false
+Block[118] 炼药锅: false
+Block[119] 末地传送门: false
+Block[120] 末地传送门 (frame): false
+Block[121] 末地石: true
+Block[122] 龙蛋: false
+Block[123] 红石灯 (unlit): true
+Block[124] 红石灯 (lit): true
+Block[125] 木台阶 (double): true
+Block[126] 木台阶 (single): false
+Block[127] 可可果: false
+Block[128] 沙石楼梯: false
+Block[129] 绿宝石矿石: true
+Block[130] 末影箱: false
+Block[131] 绊线钩: false
+Block[132] 绊线: false
+Block[133] 绿宝石块: true
+Block[134] 云杉木楼梯: false
+Block[135] 桦木楼梯: false
+Block[136] 丛林木楼梯: false
+Block[137] 命令方块: true
+Block[138] 信标: false
+Block[139] 墙: false
+Block[140] 花盆: false
+Block[141] 胡萝卜 (living): false
+Block[142] 马铃薯 (living): false
+Block[143] 按钮 (wood): false
+Block[144] 头颅: false
+Block[145] 铁砧: false
+Block[146] 陷阱箱: false
+Block[147] 测重压力板 (轻质): false
+Block[148] 测重压力板 (重质): false
+Block[149] 红石比较器 (idle): false
+Block[150] 红石比较器 (active): false
+Block[151] 阳光传感器: false
+Block[152] 红石块: false
+Block[153] 下界石英矿石: true
+Block[154] 漏斗: false
+Block[155] 石英: true
+Block[156] 石英楼梯: false
+Block[157] 激活铁轨: false
+Block[158] 投掷器: true
+Block[159] 硬化粘土 (colored): true
+Block[170] 干草块: true
+Block[171] 羊毛地毯: false
+Block[172] 硬化粘土: true
+Block[173] 煤炭块: true
+Block[198] 符文石 (adamantium): true
+Block[199] 古代金属栏杆: false
+Block[200] 铜矿石: true
+Block[201] 银矿石: true
+Block[202] 秘银矿石: true
+Block[203] 艾德曼矿石: true
+Block[204] 铜块: true
+Block[205] 银块: true
+Block[206] 秘银块: true
+Block[207] 艾德曼块: true
+Block[208] 铜门: false
+Block[209] 银门: false
+Block[210] 金门: false
+Block[211] 秘银门: false
+Block[212] 艾德曼门: false
+Block[213] 铜栏杆: false
+Block[214] 银栏杆: false
+Block[215] 金栏杆: false
+Block[216] 秘银栏杆: false
+Block[217] 艾德曼栏杆: false
+Block[218] 粘土炉 (idle): true
+Block[219] 粘土炉 (active): true
+Block[220] 沙石炉 (idle): true
+Block[221] 沙石炉 (active): true
+Block[222] 黑曜石熔炉 (idle): true
+Block[223] 黑曜石熔炉 (active): true
+Block[224] 地狱岩熔炉 (idle): true
+Block[225] 地狱岩熔炉 (active): true
+Block[226] 黑曜石台阶 (double): true
+Block[227] 黑曜石台阶 (single): false
+Block[228] 黑曜石楼梯: false
+Block[229] 铜砧: false
+Block[230] 银砧: false
+Block[231] 金砧: false
+Block[232] 秘银砧: false
+Block[233] 艾德曼砧: false
+Block[234] 洋葱 (living): false
+Block[235] 小麦 (dead): false
+Block[236] 胡萝卜 (dead): false
+Block[237] 马铃薯 (dead): false
+Block[238] 洋葱 (dead): false
+Block[239] 铜保险箱: false
+Block[240] 银保险箱: false
+Block[241] 金保险箱: false
+Block[242] 铁保险箱: false
+Block[243] 秘银保险箱: false
+Block[244] 艾德曼保险箱: false
+Block[245] 附魔台 (emerald): false
+Block[246] 火种: false
+Block[247] 符文石 (mithril): true
+Block[248] 花盆: false
+Block[249] 灌木: false
+Block[250] 硬化粘土炉 (idle): true
+Block[251] 硬化粘土炉 (active): true
+Block[252] 古代金属块: true
+Block[253] 古代金属门: false
+Block[254] 古代金属砧: false
+Block[255] 古代金属保险箱: false

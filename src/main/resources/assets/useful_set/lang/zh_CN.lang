@@ -1,0 +1,17 @@
+itemGroup.usefulSet=实用集合
+
+item.minecart_tree_controller.name=林业矿车
+item.pipe_wrench.name=管道扳手
+item.pipe_wrench.tooltip.right=右键管道侧面切换模式【蓝色输入/橙色输出】
+item.pipe_wrench.tooltip.left=左键管道：直接拆除并掉落过滤器
+item.pipe_wrench.tooltip.filter=不用扳手右键输出面：打开该面的过滤界面
+item.pipe_wrench.tooltip.modes=输入面抽取相邻容器，输出面注入相邻容器
+item.filter.name=白名单过滤器
+item.lava_in_pipes.name=管道岩浆
+item.tooltip.minecartTreeController.destoryCount=破坏超过3次不再掉落矿车
+
+tile.pipe.name=管道
+
+container.minecart=矿车
+container.filter=过滤
+container.pipeFilter=管道过滤器

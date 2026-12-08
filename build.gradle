@@ -1,0 +1,114 @@
+import java.text.SimpleDateFormat
+
+plugins {
+    id 'fml-loom' version '0.1'
+    id 'maven-publish'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = "[实用集合]" + project.archives_base_name
+}
+
+repositories {
+    mavenCentral()
+    mavenLocal()
+    maven {
+        name = "ModdedMITE"
+        url = uri("https://maven.limingzxc.top/repository/maven-public/")
+    }
+}
+
+configurations {
+    fml
+    all {
+        exclude group: "com.github.MinecraftIsTooEasy", module: "ModernMITE"
+        exclude group: "com.github.MinecraftIsTooEasy", module: "OMMC"
+        exclude group: "com.github.MinecraftIsTooEasy", module: "Neodymium"
+        exclude group: "com.github.MinecraftIsTooEasy", module: "RustedIronCore"
+        exclude group: "com.github.MinecraftIsTooEasy", module: "NewShop"
+    }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+
+    fml "com.github.MinecraftIsTooEasy:FishModLoader:3.4.3"
+    implementation "com.github.MinecraftIsTooEasy:FishModLoader:3.4.3"
+    implementation "com.github.MinecraftIsTooEasy:ManyLib:2.3.0"
+    implementation "org.moddedmite:rusted-iron-core:1.6.1"
+
+    // ModMenu 使用 Gson 2.10+ 的 JsonArray.add(String)；1.6.4 自带旧版 Gson 会 NoSuchMethodError
+    localRuntime "com.github.MinecraftIsTooEasy:FastUtil:8.5.12"
+    localRuntime "com.github.MinecraftIsTooEasy:Gson:2.10.1"
+}
+
+def fmlResolvedFile = configurations.fml.files.iterator().next()
+
+loom {
+    accessWidenerPath = file("src/main/resources/useful_set.accesswidener")
+    mergedMinecraftJar()
+
+    mods {
+        "useful-set" {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+loom.setFML(fmlResolvedFile)
+dependencies.add("mappings", loom.fmlMCPMappings())
+
+processResources {
+    inputs.property "version", project.version
+
+    filesMatching("fml.mod.json") {
+        expand "version": project.version
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.release = 17
+}
+
+java {
+    withSourcesJar()
+
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+jar {
+    from("LICENSE") {
+        rename { "${it}_${project.base.archivesName.get()}" }
+    }
+}
+
+tasks.named('runClient', JavaExec).configure { exec ->
+    def user = project.hasProperty('username') ? project.username : 'wensc'
+    exec.setArgs(['--username', user, '--session', '0', '--width', '854', '--height', '480'])
+}
+
+publishing {
+    publications {
+        mavenJava(MavenPublication) {
+            groupId = project.maven_group
+            artifactId = project.maven_id
+            version = project.mod_version
+            from components.java
+        }
+    }
+    repositories {
+        maven {
+            name = "ModdedMITE"
+            url = uri("https://maven.limingzxc.top/repository/maven-releases/")
+            credentials {
+                username = project.findProperty("nexusUsername")
+                password = project.findProperty("nexusPassword")
+            }
+        }
+    }
+}

@@ -1,0 +1,85 @@
+Only the blocks that this tool is effective against are listed.
+
+Decay Rate vs Entity
+--------------------
+General Factor: x0.5
+All: 50
+
+Decay Rate vs Block
+-------------------
+General Factor: x1
+Block[6][0] 橡树树苗: 2
+Block[6][1] 云杉树苗: 2
+Block[6][2] 桦木树苗: 2
+Block[6][3] 丛林树苗: 2
+Block[18][0] 橡树树叶: 20
+Block[18][1] 云杉树叶: 20
+Block[18][2] 白桦树叶: 20
+Block[18][3] 丛林树叶: 20
+Block[26] 床: 10
+Block[30] 蜘蛛网: 10
+Block[31][1] 草 (tall): 2
+Block[31][2] 蕨 (tall): 2
+Block[32][0] 枯死的灌木: 2
+Block[32][1] 凋零灌木: 2
+Block[35][0] 羊毛: 40
+Block[35][1] 橙色羊毛: 40
+Block[35][2] 品红色羊毛: 40
+Block[35][3] 淡蓝色羊毛: 40
+Block[35][4] 黄色羊毛: 40
+Block[35][5] 黄绿色羊毛: 40
+Block[35][6] 粉红色羊毛: 40
+Block[35][7] 灰色羊毛: 40
+Block[35][8] 淡灰色羊毛: 40
+Block[35][9] 青色羊毛: 40
+Block[35][10] 紫色羊毛: 40
+Block[35][11] 蓝色羊毛: 40
+Block[35][12] 棕色羊毛: 40
+Block[35][13] 绿色羊毛: 40
+Block[35][14] 红色羊毛: 40
+Block[35][15] 黑色羊毛: 40
+Block[37] 蒲公英: 0
+Block[38][0] 玫瑰: 0
+Block[38][1] 兰花: 0
+Block[38][2] 绒球葱: 0
+Block[38][5] 郁金香: 0
+Block[38][7] 大丽花: 0
+Block[38][8] 雏菊: 0
+Block[39] 蘑菇 (brown, small): 0
+Block[40] 蘑菇 (red, small): 0
+Block[59] 小麦 (living): 2
+Block[83] 甘蔗: 4
+Block[86] 南瓜: 60
+Block[91] 南瓜灯: 100
+Block[103] 西瓜: 60
+Block[104] 茎 (pumpkin): 2
+Block[105] 茎 (melon): 2
+Block[106] 藤蔓: 10
+Block[111] 睡莲: 2
+Block[115] 地狱疣: 0
+Block[127] 可可果: 10
+Block[141] 胡萝卜 (living): 2
+Block[142] 马铃薯 (living): 2
+Block[170] 干草块: 25
+Block[171][0] 地毯: 10
+Block[171][1] 橙色地毯: 10
+Block[171][2] 品红色地毯: 10
+Block[171][3] 淡蓝色地毯: 10
+Block[171][4] 黄色地毯: 10
+Block[171][5] 黄绿色地毯: 10
+Block[171][6] 粉红色地毯: 10
+Block[171][7] 灰色地毯: 10
+Block[171][8] 淡灰色地毯: 10
+Block[171][9] 青色地毯: 10
+Block[171][10] 紫色地毯: 10
+Block[171][11] 蓝色地毯: 10
+Block[171][12] 棕色地毯: 10
+Block[171][13] 绿色地毯: 10
+Block[171][14] 红色地毯: 10
+Block[171][15] 黑色地毯: 10
+Block[234] 洋葱 (living): 2
+Block[235] 小麦 (dead): 2
+Block[236] 胡萝卜 (dead): 2
+Block[237] 马铃薯 (dead): 2
+Block[238] 洋葱 (dead): 2
+Block[249][12] 蓝莓丛: 2

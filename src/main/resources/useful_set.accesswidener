@@ -1,0 +1,5 @@
+accessWidener v2 named
+accessible field net/minecraft/TileEntityRenderer specialRendererMap Ljava/util/Map;
+accessible method net/minecraft/EnumDirection getFace ()Lnet/minecraft/EnumFace;
+accessible method net/minecraft/EnumDirection getOppositeFace ()Lnet/minecraft/EnumFace;
+accessible method net/minecraft/AxisAlignedBB <init> (DDDDDD)V
