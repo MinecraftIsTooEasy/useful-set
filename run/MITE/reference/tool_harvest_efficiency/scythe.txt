@@ -1,7 +1,0 @@
-Only the blocks that this tool is effective against are listed.
-
-Harvest Efficiency
-------------------
-Block[31][1] 草 (tall): 4.0
-Block[31][2] 蕨 (tall): 4.0
-Block[59] 小麦 (living): 4.0
