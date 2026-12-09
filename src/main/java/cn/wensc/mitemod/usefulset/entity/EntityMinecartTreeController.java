@@ -186,6 +186,7 @@ public class EntityMinecartTreeController extends EntityMinecartContainer implem
     private static final int MAX_WOOD_TO_CUT = 8192;
 
     private boolean isWood(Block block) {
+        if (block == null) return false;
         return block == Block.wood || block == SECONDARY_WOOD || block == EXTREME_WOOD;
     }
 
@@ -197,11 +198,13 @@ public class EntityMinecartTreeController extends EntityMinecartContainer implem
 
     private static boolean isWood(ItemStack stack) {
         Block block = getBlockFromStack(stack);
+        if (block == null) return false;
         return block == Block.wood || block == SECONDARY_WOOD || block == EXTREME_WOOD;
     }
 
     private static boolean isSapling(ItemStack stack) {
         Block block = getBlockFromStack(stack);
+        if (block == null) return false;
         return block == Block.sapling || block == SECONDARY_SAPLING || block == EXTREME_SAPLING;
     }
 
@@ -244,10 +247,11 @@ public class EntityMinecartTreeController extends EntityMinecartContainer implem
         while (!stack.isEmpty() && cut_count < MAX_WOOD_TO_CUT) {
             int[] pos = stack.pop();
             int x = pos[0], y = pos[1], z = pos[2];
-            if (!isWood(worldObj.getBlock(x, y, z))) continue;
+            Block block = worldObj.getBlock(x, y, z);
+            if (!isWood(block)) continue;
 
             BlockBreakInfo info = new BlockBreakInfo(worldObj, x, y, z)
-                    .setBlock(worldObj.getBlock(x, y, z), worldObj.getBlockMetadata(x, y, z));
+                    .setBlock(block, worldObj.getBlockMetadata(x, y, z));
             worldObj.destroyBlock(info, true);
             ++cut_count;
 
